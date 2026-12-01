@@ -4,308 +4,6 @@
   {
    "away": {
     "label": {
-     "de": "Trabzonspor",
-     "en": "Trabzonspor",
-     "ru": "Трабзонспор"
-    },
-    "name": "Trabzonspor",
-    "names": [
-     "Trabzonspor",
-     "Трабзонспор",
-     "Trabzonspor Kulübü",
-     "Трабзонспор Трабзон"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Göztepe Izmir",
-     "en": "Göztepe S.K.",
-     "ru": "Гёзтепе"
-    },
-    "name": "Göztepe",
-    "names": [
-     "Göztepe",
-     "Гёзтепе",
-     "Göztepe S.K.",
-     "Göztepe Izmir",
-     "Göztepe SK",
-     "Göztepe A.Ş.",
-     "Göztepe Sportif Yatırımlar A.Ş.",
-     "Goztepe Izmir"
-    ]
-   },
-   "id": "thesportsdb:2527834",
-   "league": "Süper Lig",
-   "leagueLabel": {
-    "en": "Turkish Süper Lig",
-    "ru": "Суперлига Турции"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796054400
-  },
-  {
-   "away": {
-    "label": {
-     "de": "Spartak Moskau",
-     "en": "Spartak Moscow",
-     "ru": "Спартак"
-    },
-    "name": "Spartak Moscow",
-    "names": [
-     "Spartak Moscow",
-     "Spartak Moskau",
-     "Спартак",
-     "FC Spartak Moscow",
-     "Spartak Moskva",
-     "Народная команда",
-     "ФК Спартак Москва",
-     "Спартак Москва",
-     "Спартак-Москва",
-     "ФК Спартак",
-     "ФКСМ",
-     "Московский футбольный клуб \"Спартак\"",
-     "FCSM",
-     "Футбольный клуб Спартак Москва"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "FK Fakel Woronesch",
-     "en": "FC Fakel Voronezh",
-     "ru": "Факел"
-    },
-    "name": "Fakel Voronezh",
-    "names": [
-     "Fakel Voronezh",
-     "Факел",
-     "FC Fakel Voronezh",
-     "FK Fakel Woronesch",
-     "Fakel Woronesch",
-     "Факел Воронеж",
-     "Футбольный клуб Факел Воронеж",
-     "Fakel Voronezh Logo"
-    ]
-   },
-   "id": "thesportsdb:2501984",
-   "league": "Russian Premier League",
-   "leagueLabel": {
-    "de": "Russische Premjer-Liga",
-    "ru": "РПЛ"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796056200
-  },
-  {
-   "away": {
-    "label": {
-     "de": "Atalanta Bergamo",
-     "en": "Atalanta BC",
-     "ru": "Аталанта"
-    },
-    "name": "Atalanta",
-    "names": [
-     "Atalanta",
-     "Atalanta BC",
-     "Atalanta Bergamo",
-     "Аталанта",
-     "Atalanta Bergamasca Calcio",
-     "Atalanta B.C.",
-     "AtalantaBC",
-     "AtalantaB.C."
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "U.S. Lecce",
-     "en": "US Lecce",
-     "ru": "Лечче"
-    },
-    "name": "Lecce",
-    "names": [
-     "Lecce",
-     "US Lecce",
-     "U.S. Lecce",
-     "Лечче",
-     "Unione Sportiva Lecce",
-     "USLecce",
-     "U.S.Lecce",
-     "U.S.L.",
-     "Lecce Sports Union"
-    ]
-   },
-   "id": "thesportsdb:2482266",
-   "league": "Serie A",
-   "leagueLabel": {
-    "ru": "Серия А"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796059800
-  },
-  {
-   "away": {
-    "label": {
-     "de": "Galatasaray Istanbul",
-     "en": "Galatasaray S.K.",
-     "ru": "Галатасарай"
-    },
-    "name": "Galatasaray",
-    "names": [
-     "Galatasaray",
-     "Галатасарай",
-     "Galatasaray S.K.",
-     "Galatasaray Istanbul",
-     "Cim bom",
-     "Galatasaray Spor Klübü",
-     "Галатасарай Стамбул",
-     "Galatasaray Spor Kulübü",
-     "ФК Галатасарай",
-     "Galatasaray S. K.",
-     "Galatasaray SK",
-     "Galatasaray S K",
-     "Cimbom",
-     "Galatasaray AŞ",
-     "Galatasaray Sports Club"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Beşiktaş Istanbul",
-     "en": "Beşiktaş J.K.",
-     "ru": "Бешикташ"
-    },
-    "name": "Beşiktaş",
-    "names": [
-     "Beşiktaş",
-     "Beşiktaş Istanbul",
-     "Beşiktaş J.K.",
-     "Бешикташ",
-     "Beşiktaş Jimnastik Kulübü",
-     "Beşiktaş JK",
-     "Besiktas JK",
-     "Besiktas Jimnastik Kulübü",
-     "Besiktas Istanbul",
-     "Бешикташ Стамбул",
-     "ФК Бешикташ",
-     "BJK",
-     "Besiktas",
-     "Besiktas J.K.",
-     "Besiktas Jimnastik Kulubu",
-     "B.J.K."
-    ]
-   },
-   "id": "thesportsdb:2527832",
-   "league": "Süper Lig",
-   "leagueLabel": {
-    "en": "Turkish Süper Lig",
-    "ru": "Суперлига Турции"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796061600
-  },
-  {
-   "away": {
-    "label": {
-     "de": "AC Milan",
-     "en": "AC Milan",
-     "ru": "Милан"
-    },
-    "name": "AC Milan",
-    "names": [
-     "AC Milan",
-     "Milan",
-     "Милан",
-     "Associazione Calcio Milan",
-     "Association Football Milan",
-     "ACMilan",
-     "A.C. Milan",
-     "A.C.M.",
-     "ACM",
-     "A.C.Milan",
-     "ФК Милан",
-     "AC Mailand",
-     "Mailand"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Cagliari Calcio",
-     "en": "Cagliari Calcio",
-     "ru": "Кальяри"
-    },
-    "name": "Cagliari",
-    "names": [
-     "Cagliari",
-     "Cagliari Calcio",
-     "Кальяри"
-    ]
-   },
-   "id": "thesportsdb:2482259",
-   "league": "Serie A",
-   "leagueLabel": {
-    "ru": "Серия А"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796067900
-  },
-  {
-   "away": {
-    "label": {
-     "de": "FC Getafe",
-     "en": "Getafe CF",
-     "ru": "Хетафе"
-    },
-    "name": "Getafe",
-    "names": [
-     "Getafe",
-     "Getafe CF",
-     "FC Getafe",
-     "Хетафе",
-     "Getafe Club de Fútbol",
-     "Getafe Club de Futbol",
-     "Getafe Club de Fútbol Team",
-     "Getafe Football Club",
-     "Getafe Club of Football",
-     "Getafe C.F."
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Espanyol Barcelona",
-     "en": "RCD Espanyol de Barcelona",
-     "ru": "Эспаньол"
-    },
-    "name": "Espanyol",
-    "names": [
-     "Espanyol",
-     "RCD Espanyol de Barcelona",
-     "Espanyol Barcelona",
-     "Эспаньол",
-     "RCDE",
-     "RCD Espanyol",
-     "R.C.D. Espanyol de Barcelona",
-     "R.C.D. Espanyol of Barcelona",
-     "R.C.D. Espanyol",
-     "RCD Espanyol of Barcelona",
-     "Espanyol of Barcelona"
-    ]
-   },
-   "id": "thesportsdb:2506303",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796068800
-  },
-  {
-   "away": {
-    "label": {
      "de": "Ipswich Town",
      "en": "Ipswich Town F.C.",
      "ru": "Ипсвич Таун"
@@ -351,6 +49,62 @@
    "source": "TheSportsDB",
    "sport": "soccer",
    "start": 1796155200
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Real Madrid",
+     "en": "Real Madrid Club de Fútbol",
+     "ru": "Реал Мадрид"
+    },
+    "name": "Real Madrid",
+    "names": [
+     "Real Madrid",
+     "Реал Мадрид",
+     "Real Madrid Club de Fútbol",
+     "Real Madrid Football Club",
+     "Real Madrid C.F.",
+     "RMCF",
+     "Real FC",
+     "Real",
+     "Royal Madrid Football Club",
+     "Real Madrid Club of Football",
+     "Real Football Club",
+     "Royal Madrid",
+     "Madrid Football Club",
+     "Madrid FC",
+     "Madrid",
+     "Real Madrid CF",
+     "ФК Реал Мадрид"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Real Sociedad",
+     "en": "Real Sociedad",
+     "ru": "Реал Сосьедад"
+    },
+    "name": "Real Sociedad",
+    "names": [
+     "Real Sociedad",
+     "Реал Сосьедад",
+     "Real Sociedad de Futbol",
+     "Real Sociedad San Sebastian",
+     "Real Sociedad de Fútbol",
+     "Real Sociedad San Sebastián",
+     "Donostia Football Club",
+     "San Sebastián Foot-Ball Club",
+     "San Sebastian Foot-Ball Club"
+    ]
+   },
+   "id": "thesportsdb:2506397",
+   "league": "La Liga",
+   "leagueLabel": {
+    "ru": "Ла Лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1796234400
   },
   {
    "away": {
@@ -787,6 +541,71 @@
   {
    "away": {
     "label": {
+     "de": "Atlético Madrid",
+     "en": "Atlético Madrid",
+     "ru": "Атлетико Мадрид"
+    },
+    "name": "Atlético Madrid",
+    "names": [
+     "Atlético Madrid",
+     "Атлетико Мадрид",
+     "Atletico Madrid",
+     "Atlético de Madrid",
+     "Atletico de Madrid",
+     "Club Atlético de Madrid S.A.D.",
+     "Club Atletico de Madrid S.A.D.",
+     "Club Atlético de Madrid",
+     "Atletico",
+     "El Atleti",
+     "ATM Football Club",
+     "Atletico of Madrid",
+     "Atleti de Madrid",
+     "ATM",
+     "Atl. de Madrid",
+     "The Atletico",
+     "Atlético",
+     "AtléticoDeMadrid"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FC Barcelona",
+     "en": "FC Barcelona",
+     "ru": "Барселона"
+    },
+    "name": "Barcelona",
+    "names": [
+     "Barcelona",
+     "FC Barcelona",
+     "Барселона",
+     "Fútbol Club Barcelona",
+     "Barcelona FC",
+     "F.C. Barcelona",
+     "Barcelona Football Club",
+     "Football Club of Barcelona",
+     "FC Barcelona Football",
+     "Barcelona Football",
+     "FCBarcelona",
+     "F.C.B.",
+     "F.C.Barcelona",
+     "Football Club Barcelona",
+     "ФК Барселона",
+     "ФК «Барселона»",
+     "«Барселона»"
+    ]
+   },
+   "id": "thesportsdb:2506389",
+   "league": "La Liga",
+   "leagueLabel": {
+    "ru": "Ла Лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1796243400
+  },
+  {
+   "away": {
+    "label": {
      "de": "FC Fulham",
      "en": "Fulham F.C.",
      "ru": "Фулхэм"
@@ -1119,55 +938,6 @@
   {
    "away": {
     "label": {
-     "de": "Espanyol Barcelona",
-     "en": "RCD Espanyol de Barcelona",
-     "ru": "Эспаньол"
-    },
-    "name": "Espanyol",
-    "names": [
-     "Espanyol",
-     "RCD Espanyol de Barcelona",
-     "Espanyol Barcelona",
-     "Эспаньол",
-     "RCDE",
-     "RCD Espanyol",
-     "R.C.D. Espanyol de Barcelona",
-     "R.C.D. Espanyol of Barcelona",
-     "R.C.D. Espanyol",
-     "RCD Espanyol of Barcelona",
-     "Espanyol of Barcelona"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Deportivo Alavés",
-     "en": "Deportivo Alavés",
-     "ru": "Алавес"
-    },
-    "name": "Deportivo Alavés",
-    "names": [
-     "Deportivo Alavés",
-     "Алавес",
-     "Deportivo Alaves",
-     "Alavés",
-     "Alaves",
-     "Deportivo Alaves Soccer",
-     "Alaves Football",
-     "Alaves Soccer"
-    ]
-   },
-   "id": "thesportsdb:2506314",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796414400
-  },
-  {
-   "away": {
-    "label": {
      "de": "FK Orenburg",
      "en": "FC Orenburg",
      "ru": "Оренбург"
@@ -1353,57 +1123,6 @@
    "source": "TheSportsDB",
    "sport": "soccer",
    "start": 1796473800
-  },
-  {
-   "away": {
-    "label": {
-     "de": "Deportivo A Coruña",
-     "en": "Deportivo de A Coruña",
-     "ru": "Депортиво Ла-Корунья"
-    },
-    "name": "Deportivo de A Coruña",
-    "names": [
-     "Deportivo de A Coruña",
-     "Deportivo A Coruña",
-     "Депортиво Ла-Корунья",
-     "Deportivo de La Coruña",
-     "Real Club Deportivo de La Coruña",
-     "Depor",
-     "Real Club Deportivo de A Coruña",
-     "Deportivo da Coruña",
-     "Deportivo La Coruña",
-     "RC Deportivo",
-     "Dépor",
-     "Deportivo",
-     "Real Club Deportivo de La Coruña S.A.D.",
-     "R.C. Deportivo de La Coruña"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Racing de Santander",
-     "en": "Racing de Santander",
-     "ru": "Расинг"
-    },
-    "name": "Racing de Santander",
-    "names": [
-     "Racing de Santander",
-     "Расинг",
-     "Racing Club de Santander",
-     "Real Racing Club de Santander",
-     "Racing Santander",
-     "Real Racing Club",
-     "Real Santander SD"
-    ]
-   },
-   "id": "thesportsdb:2506318",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796475600
   },
   {
    "away": {
@@ -2084,56 +1803,6 @@
   {
    "away": {
     "label": {
-     "de": "Levante UD",
-     "en": "Levante UD",
-     "ru": "Леванте"
-    },
-    "name": "Levante",
-    "names": [
-     "Levante",
-     "Levante UD",
-     "Леванте",
-     "FC Levante",
-     "Levante Unión Deportiva",
-     "Levante Union Deportiva",
-     "Levante U.D.",
-     "UD Levante",
-     "Levante UD Football",
-     "Levante Football Club",
-     "Levante FC",
-     "Levante Sports Union"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Rayo Vallecano",
-     "en": "Rayo Vallecano",
-     "ru": "Райо Вальекано"
-    },
-    "name": "Rayo Vallecano",
-    "names": [
-     "Rayo Vallecano",
-     "Райо Вальекано",
-     "Rayo Vallecano de Madrid",
-     "Rayo Football",
-     "Rayo Vellecano Football",
-     "Rayo Vellecano Soccer Club",
-     "Rayo",
-     "Vallecano"
-    ]
-   },
-   "id": "thesportsdb:2506317",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796483700
-  },
-  {
-   "away": {
-    "label": {
      "de": "Fenerbahçe Istanbul",
      "en": "Fenerbahçe Istanbul",
      "ru": "Фенербахче"
@@ -2480,58 +2149,6 @@
   {
    "away": {
     "label": {
-     "de": "Real Sociedad",
-     "en": "Real Sociedad",
-     "ru": "Реал Сосьедад"
-    },
-    "name": "Real Sociedad",
-    "names": [
-     "Real Sociedad",
-     "Реал Сосьедад",
-     "Real Sociedad de Futbol",
-     "Real Sociedad San Sebastian",
-     "Real Sociedad de Fútbol",
-     "Real Sociedad San Sebastián",
-     "Donostia Football Club",
-     "San Sebastián Foot-Ball Club",
-     "San Sebastian Foot-Ball Club"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "FC Villarreal",
-     "en": "Villarreal CF",
-     "ru": "Вильярреал"
-    },
-    "name": "Villarreal",
-    "names": [
-     "Villarreal",
-     "Villarreal CF",
-     "FC Villarreal",
-     "Вильярреал",
-     "Villarreal Club de Futbol",
-     "Villarreal Club Football",
-     "Villarreal 1923",
-     "Villarreal Club de Fútbol 1923",
-     "Villarreal Club de Fútbol",
-     "Villarreal Club of Football",
-     "Villarreal CF 1923",
-     "Villarreal C.F.",
-     "VCF"
-    ]
-   },
-   "id": "thesportsdb:2506312",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796491800
-  },
-  {
-   "away": {
-    "label": {
      "de": "U.S. Lecce",
      "en": "US Lecce",
      "ru": "Лечче"
@@ -2829,66 +2446,6 @@
   {
    "away": {
     "label": {
-     "de": "Celta Vigo",
-     "en": "RC Celta de Vigo",
-     "ru": "Сельта"
-    },
-    "name": "Celta Vigo",
-    "names": [
-     "Celta Vigo",
-     "RC Celta de Vigo",
-     "Сельта",
-     "R.C. Celta de Vigo",
-     "Celta de Vigo",
-     "Real Club Celta de Vigo",
-     "Fortuna de Vigo",
-     "Real Club Fortuna de Vigo",
-     "Real Club Celta S.A.D.",
-     "RC Celta",
-     "Real Club Celta",
-     "RCCV",
-     "Celta"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "FC Barcelona",
-     "en": "FC Barcelona",
-     "ru": "Барселона"
-    },
-    "name": "Barcelona",
-    "names": [
-     "Barcelona",
-     "FC Barcelona",
-     "Барселона",
-     "Fútbol Club Barcelona",
-     "Barcelona FC",
-     "F.C. Barcelona",
-     "Barcelona Football Club",
-     "Football Club of Barcelona",
-     "FC Barcelona Football",
-     "Barcelona Football",
-     "FCBarcelona",
-     "F.C.B.",
-     "F.C.Barcelona",
-     "Football Club Barcelona",
-     "ФК Барселона",
-     "ФК «Барселона»",
-     "«Барселона»"
-    ]
-   },
-   "id": "thesportsdb:2506309",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796500800
-  },
-  {
-   "away": {
-    "label": {
      "de": "Kocaelispor",
      "en": "Kocaelispor",
      "ru": "Коджаэлиспор"
@@ -3028,47 +2585,6 @@
    "source": "TheSportsDB",
    "sport": "soccer",
    "start": 1796556600
-  },
-  {
-   "away": {
-    "label": {
-     "de": "FC Elche",
-     "en": "Elche CF",
-     "ru": "Эльче"
-    },
-    "name": "Elche",
-    "names": [
-     "Elche",
-     "Elche CF",
-     "FC Elche",
-     "Эльче",
-     "Elche Club de Futbol"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "CA Osasuna",
-     "en": "Club Atlético Osasuna",
-     "ru": "Осасуна"
-    },
-    "name": "Osasuna",
-    "names": [
-     "Osasuna",
-     "Club Atlético Osasuna",
-     "CA Osasuna",
-     "Осасуна",
-     "Osasuna Pamplona",
-     "CA Osasuna Pamplona"
-    ]
-   },
-   "id": "thesportsdb:2506316",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796562000
   },
   {
    "away": {
@@ -3484,59 +3000,6 @@
   {
    "away": {
     "label": {
-     "de": "Real Madrid",
-     "en": "Real Madrid Club de Fútbol",
-     "ru": "Реал Мадрид"
-    },
-    "name": "Real Madrid",
-    "names": [
-     "Real Madrid",
-     "Реал Мадрид",
-     "Real Madrid Club de Fútbol",
-     "Real Madrid Football Club",
-     "Real Madrid C.F.",
-     "RMCF",
-     "Real FC",
-     "Real",
-     "Royal Madrid Football Club",
-     "Real Madrid Club of Football",
-     "Real Football Club",
-     "Royal Madrid",
-     "Madrid Football Club",
-     "Madrid FC",
-     "Madrid",
-     "Real Madrid CF",
-     "ФК Реал Мадрид"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Athletic Bilbao",
-     "en": "Athletic Club",
-     "ru": "Атлетик Бильбао"
-    },
-    "name": "Athletic Bilbao",
-    "names": [
-     "Athletic Bilbao",
-     "Athletic Club",
-     "Атлетик Бильбао",
-     "Vizcaya de Bilbao",
-     "Athletic Club de Bilbao",
-     "Athletic"
-    ]
-   },
-   "id": "thesportsdb:2506311",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796570100
-  },
-  {
-   "away": {
-    "label": {
      "de": "Çorum Belediyespor",
      "en": "Çorum FK",
      "ru": "Чорум"
@@ -3822,63 +3285,6 @@
   {
    "away": {
     "label": {
-     "de": "FC Valencia",
-     "en": "Valencia CF",
-     "ru": "Валенсия"
-    },
-    "name": "Valencia",
-    "names": [
-     "Valencia",
-     "Valencia CF",
-     "FC Valencia",
-     "Валенсия",
-     "Valencia C.F.",
-     "Valencia Club de Fútbol",
-     "VCF",
-     "Valencia Club de Futbol",
-     "Valencia Club de Fútbol team",
-     "Valencia Football Club",
-     "Valencia Club of Football",
-     "ValenciaCF",
-     "ValenciaC.F.",
-     "V.C.F.",
-     "Футбольный клуб Валенсия",
-     "Валенсия ФК",
-     "ФК Валенсия"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "FC Getafe",
-     "en": "Getafe CF",
-     "ru": "Хетафе"
-    },
-    "name": "Getafe",
-    "names": [
-     "Getafe",
-     "Getafe CF",
-     "FC Getafe",
-     "Хетафе",
-     "Getafe Club de Fútbol",
-     "Getafe Club de Futbol",
-     "Getafe Club de Fútbol Team",
-     "Getafe Football Club",
-     "Getafe Club of Football",
-     "Getafe C.F."
-    ]
-   },
-   "id": "thesportsdb:2506315",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796578200
-  },
-  {
-   "away": {
-    "label": {
      "de": "Parma Calcio 1913",
      "en": "Parma Calcio 1913",
      "ru": "Парма"
@@ -3983,64 +3389,147 @@
   {
    "away": {
     "label": {
-     "de": "Betis Sevilla",
-     "en": "Real Betis Balompié",
-     "ru": "Реал Бетис"
+     "de": "Göztepe Izmir",
+     "en": "Göztepe S.K.",
+     "ru": "Гёзтепе"
     },
-    "name": "Real Betis",
+    "name": "Göztepe",
     "names": [
-     "Real Betis",
-     "Real Betis Balompié",
-     "Betis Sevilla",
-     "Реал Бетис",
-     "balompédicos",
-     "Real Betis football",
-     "Real Betis Soccer",
-     "Real Betis Balompié S.A.D.",
-     "Betis",
-     "Real Betis Sevilla",
-     "Real Betis Balompie"
+     "Göztepe",
+     "Гёзтепе",
+     "Göztepe S.K.",
+     "Göztepe Izmir",
+     "Göztepe SK",
+     "Göztepe A.Ş.",
+     "Göztepe Sportif Yatırımlar A.Ş.",
+     "Goztepe Izmir"
     ]
    },
    "home": {
     "label": {
-     "de": "Atlético Madrid",
-     "en": "Atlético Madrid",
-     "ru": "Атлетико Мадрид"
+     "de": "Kasımpaşa Istanbul",
+     "en": "Kasımpaşa S.K.",
+     "ru": "Касымпаша"
     },
-    "name": "Atlético Madrid",
+    "name": "Kasımpaşa",
     "names": [
-     "Atlético Madrid",
-     "Атлетико Мадрид",
-     "Atletico Madrid",
-     "Atlético de Madrid",
-     "Atletico de Madrid",
-     "Club Atlético de Madrid S.A.D.",
-     "Club Atletico de Madrid S.A.D.",
-     "Club Atlético de Madrid",
-     "Atletico",
-     "El Atleti",
-     "ATM Football Club",
-     "Atletico of Madrid",
-     "Atleti de Madrid",
-     "ATM",
-     "Atl. de Madrid",
-     "The Atletico",
-     "Atlético",
-     "AtléticoDeMadrid"
+     "Kasımpaşa",
+     "Касымпаша",
+     "Kasımpaşa S.K.",
+     "Kasımpaşa Istanbul",
+     "Kasımpaşa SK",
+     "Kasımpaşa Spor Kulübü"
     ]
    },
-   "id": "thesportsdb:2506310",
-   "league": "La Liga",
+   "id": "thesportsdb:2527847",
+   "league": "Süper Lig",
    "leagueLabel": {
-    "ru": "Ла Лига"
+    "en": "Turkish Süper Lig",
+    "ru": "Суперлига Турции"
    },
    "source": "TheSportsDB",
    "sport": "soccer",
-   "start": 1796587200
+   "start": 1796662800
+  },
+  {
+   "away": {
+    "label": {
+     "de": "US Sassuolo Calcio",
+     "en": "US Sassuolo Calcio",
+     "ru": "Сассуоло"
+    },
+    "name": "Sassuolo",
+    "names": [
+     "Sassuolo",
+     "US Sassuolo Calcio",
+     "Сассуоло",
+     "Sassuolo Calcio",
+     "U.S. Sassuolo Calcio",
+     "Unione Sportiva Sassuolo Calcio"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FC Venedig",
+     "en": "Venezia F.C.",
+     "ru": "Венеция"
+    },
+    "name": "Venezia",
+    "names": [
+     "Venezia",
+     "FC Venedig",
+     "Venedig",
+     "Venezia F.C.",
+     "Венеция",
+     "SSC Venedig",
+     "Venedig FC",
+     "Venezia FC",
+     "Venezia Football Club",
+     "Venice Football Club",
+     "Venice FC",
+     "Venice",
+     "VFC",
+     "VeneziaMestre FC",
+     "VeneziaMestre",
+     "Arancioneroverdi"
+    ]
+   },
+   "id": "thesportsdb:2482276",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1796664600
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Cagliari Calcio",
+     "en": "Cagliari Calcio",
+     "ru": "Кальяри"
+    },
+    "name": "Cagliari",
+    "names": [
+     "Cagliari",
+     "Cagliari Calcio",
+     "Кальяри"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "AC Florenz",
+     "en": "ACF Fiorentina",
+     "ru": "Фиорентина"
+    },
+    "name": "Fiorentina",
+    "names": [
+     "Fiorentina",
+     "Фиорентина",
+     "ACF Fiorentina",
+     "AC Florenz",
+     "Florenz",
+     "Associazione Calcio Fiorentina",
+     "A.C. Fiorentina",
+     "AC Fiorentina",
+     "A.C.F.Fiorentina",
+     "Florentia Viola",
+     "A.C.F.",
+     "ACF"
+    ]
+   },
+   "id": "thesportsdb:2482274",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1796672700
   }
  ],
- "generated": 1796032620,
+ "generated": 1796097420,
  "leagues": [
   {
    "label": {

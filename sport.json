@@ -4,55 +4,6 @@
   {
    "away": {
     "label": {
-     "de": "Ipswich Town",
-     "en": "Ipswich Town F.C.",
-     "ru": "Ипсвич Таун"
-    },
-    "name": "Ipswich Town",
-    "names": [
-     "Ipswich Town",
-     "Ipswich Town F.C.",
-     "Ипсвич Таун",
-     "Ipswich Town Football Club",
-     "Ipswich Town FC",
-     "Ipswich",
-     "The Blues",
-     "The Tractor Boys",
-     "Town",
-     "ITFC"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Coventry City",
-     "en": "Coventry City F.C.",
-     "ru": "Ковентри Сити"
-    },
-    "name": "Coventry City",
-    "names": [
-     "Coventry City",
-     "Coventry City F.C.",
-     "Ковентри Сити",
-     "Coventry City Football Club",
-     "Coventry City FC",
-     "Coventry",
-     "City",
-     "CCFC",
-     "Sky Blues"
-    ]
-   },
-   "id": "thesportsdb:2494129",
-   "league": "Premier League",
-   "leagueLabel": {
-    "ru": "Премьер-лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796155200
-  },
-  {
-   "away": {
-    "label": {
      "de": "Real Madrid",
      "en": "Real Madrid Club de Fútbol",
      "ru": "Реал Мадрид"
@@ -3527,9 +3478,510 @@
    "source": "TheSportsDB",
    "sport": "soccer",
    "start": 1796672700
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Sabah FA",
+     "en": "Sabah F.C."
+    },
+    "name": "Sabah",
+    "names": [
+     "Sabah",
+     "Sabah F.C.",
+     "Sabah FA",
+     "Sabah Football Club",
+     "Sabah FC",
+     "Sabah Football Club Sdn Bhd",
+     "Persatuan Bola Sepak Sabah"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FC Villarreal",
+     "en": "Villarreal CF",
+     "ru": "Вильярреал"
+    },
+    "name": "Villarreal CF",
+    "names": [
+     "Villarreal CF",
+     "Villarreal",
+     "FC Villarreal",
+     "Вильярреал",
+     "Villarreal Club de Futbol",
+     "Villarreal Club Football",
+     "Villarreal 1923",
+     "Villarreal Club de Fútbol 1923",
+     "Villarreal Club de Fútbol",
+     "Villarreal Club of Football",
+     "Villarreal CF 1923",
+     "Villarreal C.F.",
+     "VCF"
+    ]
+   },
+   "id": "openligadb:87478",
+   "league": "Champions League",
+   "leagueLabel": {
+    "ru": "Лига чемпионов"
+   },
+   "source": "OpenLigaDB",
+   "sport": "soccer",
+   "start": 1796751900
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Feyenoord Rotterdam",
+     "en": "Feyenoord Rotterdam",
+     "ru": "Фейеноорд"
+    },
+    "name": "Feyenoord Rotterdam",
+    "names": [
+     "Feyenoord Rotterdam",
+     "Feyenoord",
+     "Фейеноорд",
+     "Фейнорд Роттердам",
+     "Фейеноорд Роттердам",
+     "Фейенорд",
+     "Feijenoord Rotterdam",
+     "FeyenoordRotterdam"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Viking Stavanger",
+     "en": "Viking FK",
+     "ru": "Викинг"
+    },
+    "name": "Viking",
+    "names": [
+     "Viking",
+     "Viking Stavanger",
+     "Викинг",
+     "Viking FK",
+     "Viking Fotballklubb"
+    ]
+   },
+   "id": "openligadb:87479",
+   "league": "Champions League",
+   "leagueLabel": {
+    "ru": "Лига чемпионов"
+   },
+   "source": "OpenLigaDB",
+   "sport": "soccer",
+   "start": 1796751900
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Manchester City",
+     "en": "Manchester City F.C.",
+     "ru": "Манчестер Сити"
+    },
+    "name": "Manchester City",
+    "names": [
+     "Manchester City",
+     "Man'City",
+     "Manchester City F.C.",
+     "Манчестер Сити",
+     "Manchester City Football Club",
+     "The Citizens",
+     "Manchester City FC",
+     "Man City",
+     "Manchester City F.C. Soccer",
+     "Citizens",
+     "Sky Blues",
+     "MCFC",
+     "City",
+     "The Sky Blues",
+     "The Blues"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FC Barcelona",
+     "en": "FC Barcelona",
+     "ru": "Барселона"
+    },
+    "name": "FC Barcelona",
+    "names": [
+     "FC Barcelona",
+     "Barcelona",
+     "FCB",
+     "Барселона",
+     "Fútbol Club Barcelona",
+     "Barcelona FC",
+     "F.C. Barcelona",
+     "Barcelona Football Club",
+     "Football Club of Barcelona",
+     "FC Barcelona Football",
+     "Barcelona Football",
+     "FCBarcelona",
+     "F.C.B.",
+     "F.C.Barcelona",
+     "Football Club Barcelona",
+     "ФК Барселона",
+     "ФК «Барселона»",
+     "«Барселона»"
+    ]
+   },
+   "id": "openligadb:87480",
+   "league": "Champions League",
+   "leagueLabel": {
+    "ru": "Лига чемпионов"
+   },
+   "source": "OpenLigaDB",
+   "sport": "soccer",
+   "start": 1796760000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Paris Saint-Germain",
+     "en": "Paris Saint-Germain FC",
+     "ru": "Пари Сен-Жермен"
+    },
+    "name": "Paris St. Germain",
+    "names": [
+     "Paris St. Germain",
+     "Paris",
+     "Пари Сен-Жермен",
+     "Paris Saint-Germain",
+     "Paris Saint-Germain FC",
+     "Пари-Сен-Жермен Париж",
+     "Пари-Сен-Жермен",
+     "ПСЖ",
+     "Пари Сен Жермен",
+     "FC Paris St. Germain",
+     "Paris St.-Germain",
+     "PSGFC"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Aston Villa",
+     "en": "Aston Villa F.C.",
+     "ru": "Астон Вилла"
+    },
+    "name": "Aston Villa",
+    "names": [
+     "Aston Villa",
+     "Villa",
+     "Aston Villa F.C.",
+     "Астон Вилла",
+     "Aston Villa Football Club",
+     "Aston Villa FC",
+     "The Villans",
+     "The Villa",
+     "AVFC"
+    ]
+   },
+   "id": "openligadb:87481",
+   "league": "Champions League",
+   "leagueLabel": {
+    "ru": "Лига чемпионов"
+   },
+   "source": "OpenLigaDB",
+   "sport": "soccer",
+   "start": 1796760000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Slavia Prag",
+     "en": "SK Slavia Prague",
+     "ru": "Славия"
+    },
+    "name": "Slavia Prag",
+    "names": [
+     "Slavia Prag",
+     "Славия",
+     "SK Slavia Prague",
+     "SK Slavia Prag",
+     "SK Slavia Praha",
+     "Slavia Praha",
+     "Slavia Prague",
+     "S.K. Slavia Prague",
+     "SlaviaPrague",
+     "Slavia Prague Football",
+     "Slavia Prague FC",
+     "Славия Прага",
+     "ФК «Славия Прага»",
+     "«Славия Прага»",
+     "ФК «Славия»",
+     "«Славия»"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FC Bayern München",
+     "en": "FC Bayern Munich",
+     "ru": "Бавария"
+    },
+    "name": "FC Bayern München",
+    "names": [
+     "FC Bayern München",
+     "Bayern München",
+     "Bayern",
+     "FC Bayern Munich",
+     "Bayern Munich",
+     "Бавария",
+     "FCB",
+     "FC Bayern",
+     "Fußball-Club Bayern München e. V.",
+     "Bayern Muenchen",
+     "Bayern Munchen",
+     "FC Bayern Muenchen",
+     "FC Bayern Munchen",
+     "FCBM",
+     "Munich",
+     "FCBM 1900",
+     "FCB Munich",
+     "Bayern of Munich",
+     "F.C. Bayern Munich",
+     "Die Bayernf",
+     "FC Hollywood",
+     "Hollywood",
+     "FC Bavaria Munich",
+     "Bavaria Munich",
+     "ФК Бавария Мюнхен",
+     "Бавария Мюнхен"
+    ]
+   },
+   "id": "openligadb:87482",
+   "league": "Champions League",
+   "leagueLabel": {
+    "ru": "Лига чемпионов"
+   },
+   "source": "OpenLigaDB",
+   "sport": "soccer",
+   "start": 1796760000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FC Brügge",
+     "en": "Club Brugge K.V.",
+     "ru": "Брюгге"
+    },
+    "name": "FC Brügge",
+    "names": [
+     "FC Brügge",
+     "Brügge",
+     "Брюгге",
+     "Club Brugge K.V.",
+     "Club Brugge KV",
+     "Club Brügge",
+     "Club Brugge",
+     "Club Brügge KV",
+     "Брюгге Брюгге",
+     "ФК Брюгге",
+     "Club Bruges",
+     "Club Bruges KV"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "SSC Neapel",
+     "en": "SSC Napoli",
+     "ru": "Наполи"
+    },
+    "name": "SSC Napoli ",
+    "names": [
+     "SSC Napoli ",
+     "SSC Napoli",
+     "SSC Neapel",
+     "Наполи",
+     "Società Sportiva Calcio Napoli",
+     "Societa Sportiva Calcio Napoli",
+     "Napoli",
+     "SSCN",
+     "SSC Naples",
+     "S.S.C. Napoli",
+     "S.S.C.N."
+    ]
+   },
+   "id": "openligadb:87483",
+   "league": "Champions League",
+   "leagueLabel": {
+    "ru": "Лига чемпионов"
+   },
+   "source": "OpenLigaDB",
+   "sport": "soccer",
+   "start": 1796760000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Sporting Lissabon",
+     "en": "Sporting CP",
+     "ru": "Спортинг"
+    },
+    "name": "Sporting CP",
+    "names": [
+     "Sporting CP",
+     "Sporting",
+     "Спортинг",
+     "Sporting Lissabon",
+     "Спортинг Лиссабон",
+     "Sporting Clube de Portugal",
+     "Sporting Lisbon",
+     "SCP",
+     "Sporting Club Portugal",
+     "Sporting Portugal"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "AS Rom",
+     "en": "AS Roma",
+     "ru": "Рома"
+    },
+    "name": "AS Rom",
+    "names": [
+     "AS Rom",
+     "AS Roma",
+     "Roma",
+     "Рома",
+     "Associazione Sportiva Roma",
+     "ASR",
+     "ASRoma",
+     "A.S.R",
+     "La Roma",
+     "A.S.Roma",
+     "ASR 1927",
+     "A.S.R 1927",
+     "The Wolfs",
+     "Rome Sport Association",
+     "A.S. Rome",
+     "A.S.Rome",
+     "A.S. Roma"
+    ]
+   },
+   "id": "openligadb:87484",
+   "league": "Champions League",
+   "leagueLabel": {
+    "ru": "Лига чемпионов"
+   },
+   "source": "OpenLigaDB",
+   "sport": "soccer",
+   "start": 1796760000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "RB Leipzig",
+     "en": "RB Leipzig",
+     "ru": "РБ Лейпциг"
+    },
+    "name": "RB Leipzig",
+    "names": [
+     "RB Leipzig",
+     "Leipzig",
+     "РБ Лейпциг",
+     "Лейпциг",
+     "Rasenball Leipzig",
+     "RasenBallsport Leipzig e.V.",
+     "RasenBallsport Leipzig",
+     "RasenBallsport Leipzig e. V.",
+     "Ред Булл",
+     "Die Roten Bullen",
+     "The Red Bulls"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Manchester United",
+     "en": "Manchester United F.C.",
+     "ru": "Манчестер Юнайтед"
+    },
+    "name": "Manchester United FC",
+    "names": [
+     "Manchester United FC",
+     "Manchester United",
+     "ManU",
+     "Manchester United F.C.",
+     "Манчестер Юнайтед",
+     "Man United",
+     "MUFC",
+     "Manchester United Football Club",
+     "Man Utd",
+     "Red Devils",
+     "Man U",
+     "United",
+     "Newton Heath FC",
+     "Newton Heath",
+     "Newton Heath F.C.",
+     "Man U.",
+     "ManUtd",
+     "Manchester Utd.",
+     "Красные Дьяволы",
+     "ФК МЮ",
+     "Ман Ютд",
+     "Ман Юнайтед",
+     "МЮН",
+     "Красные"
+    ]
+   },
+   "id": "openligadb:87485",
+   "league": "Champions League",
+   "leagueLabel": {
+    "ru": "Лига чемпионов"
+   },
+   "source": "OpenLigaDB",
+   "sport": "soccer",
+   "start": 1796760000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Galatasaray Istanbul",
+     "en": "Galatasaray S.K."
+    },
+    "name": "Galatasaray Istanbul",
+    "names": [
+     "Galatasaray Istanbul",
+     "Galatasaray",
+     "Galatasaray S.K.",
+     "Gala",
+     "Galatasaray Women",
+     "Galatasaray Kadın"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "AEK Athen",
+     "en": "AEK Athens F.C.",
+     "ru": "АЕК"
+    },
+    "name": "AEK Athen",
+    "names": [
+     "AEK Athen",
+     "AEK Athens F.C.",
+     "AEK Athens",
+     "АЕК",
+     "Athlitiki Enosi Konstantinoupoleos",
+     "АЕК Афины",
+     "AEK FC",
+     "A.E.K. FC",
+     "A.E.K.",
+     "A.E.K. F.C.",
+     "P.A.E. AEK",
+     "PAE AEK",
+     "AEK F.C."
+    ]
+   },
+   "id": "openligadb:87486",
+   "league": "Champions League",
+   "leagueLabel": {
+    "ru": "Лига чемпионов"
+   },
+   "source": "OpenLigaDB",
+   "sport": "soccer",
+   "start": 1796760000
   }
  ],
- "generated": 1796097420,
+ "generated": 1796186276,
  "leagues": [
   {
    "label": {

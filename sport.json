@@ -1,111 +1,6 @@
 {
- "credit": "TheSportsDB, OpenLigaDB",
+ "credit": "OpenLigaDB, TheSportsDB",
  "events": [
-  {
-   "away": {
-    "label": {
-     "de": "Krylja Sowetow Samara",
-     "en": "FC Krylia Sovetov Samara",
-     "ru": "Крылья Советов"
-    },
-    "name": "Krylia Sovetov Samara",
-    "names": [
-     "Krylia Sovetov Samara",
-     "Krylja Sowetow Samara",
-     "Крылья Советов",
-     "FC Krylia Sovetov Samara",
-     "Krylja Sowetow Kujbyschew",
-     "Krylja Sowjetow Samara",
-     "FC Krylya Sovetov Samara",
-     "Krylya Sovetov Samara",
-     "Зенит Куйбышев",
-     "Крылья Советов-2",
-     "Крылья Советов Куйбышев",
-     "ФК КС",
-     "Крылья Советов Самара",
-     "ФК Крылья Советов",
-     "Зенит",
-     "PFC Krylia Sovetov"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "FK Dynamo Machatschkala",
-     "en": "FC Dynamo Makhachkala",
-     "ru": "Динамо Махачкала"
-    },
-    "name": "Dynamo Makhachkala",
-    "names": [
-     "Dynamo Makhachkala",
-     "Динамо",
-     "FC Dynamo Makhachkala",
-     "FK Dynamo Machatschkala",
-     "Dynamo Machatschkala",
-     "Динамо Махачкала",
-     "Темп"
-    ]
-   },
-   "id": "thesportsdb:2501992",
-   "league": "Russian Premier League",
-   "leagueLabel": {
-    "de": "Russische Premjer-Liga",
-    "ru": "РПЛ"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796401800
-  },
-  {
-   "away": {
-    "label": {
-     "de": "Çaykur Rizespor",
-     "en": "Çaykur Rizespor",
-     "ru": "Ризеспор"
-    },
-    "name": "Rizespor",
-    "names": [
-     "Rizespor",
-     "Ризеспор",
-     "Çaykur Rizespor",
-     "Чайкур Ризеспор",
-     "Caykur Rizespor"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Galatasaray Istanbul",
-     "en": "Galatasaray S.K.",
-     "ru": "Галатасарай"
-    },
-    "name": "Galatasaray",
-    "names": [
-     "Galatasaray",
-     "Галатасарай",
-     "Galatasaray S.K.",
-     "Galatasaray Istanbul",
-     "Cim bom",
-     "Galatasaray Spor Klübü",
-     "Галатасарай Стамбул",
-     "Galatasaray Spor Kulübü",
-     "ФК Галатасарай",
-     "Galatasaray S. K.",
-     "Galatasaray SK",
-     "Galatasaray S K",
-     "Cimbom",
-     "Galatasaray AŞ",
-     "Galatasaray Sports Club"
-    ]
-   },
-   "id": "thesportsdb:2527844",
-   "league": "Süper Lig",
-   "leagueLabel": {
-    "en": "Turkish Süper Lig",
-    "ru": "Суперлига Турции"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1796403600
-  },
   {
    "away": {
     "label": {
@@ -6132,9 +6027,202 @@
    "source": "TheSportsDB",
    "sport": "soccer",
    "start": 1796932800
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Amedspor",
+     "en": "Amed S.F.K.",
+     "ru": "Амед"
+    },
+    "name": "Amed",
+    "names": [
+     "Amed",
+     "Amedspor",
+     "Amed S.F.K.",
+     "Амед",
+     "Diyarbakır BB",
+     "Diyarbakir Büyüksehir Belediyespor",
+     "Diyarbakır Büyük Şehir Diskispor",
+     "Amed SFK",
+     "Amed SK",
+     "Diyarbakır Büyükşehir Belediyespor"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Çorum Belediyespor",
+     "en": "Çorum FK",
+     "ru": "Чорум"
+    },
+    "name": "Çorum",
+    "names": [
+     "Çorum",
+     "Çorum Belediyespor",
+     "Çorum FK"
+    ]
+   },
+   "id": "thesportsdb:2527857",
+   "league": "Süper Lig",
+   "leagueLabel": {
+    "en": "Turkish Süper Lig",
+    "ru": "Суперлига Турции"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1797008400
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FC Schalke 04",
+     "en": "Schalke 04",
+     "ru": "Шальке 04"
+    },
+    "name": "FC Schalke 04",
+    "names": [
+     "FC Schalke 04",
+     "Schalke 04",
+     "FC Schalke",
+     "Schalke",
+     "S04",
+     "Шальке 04",
+     "Шальке",
+     "FC Gelsenkirchen-Schalke 04 e. V.",
+     "Gelsenkirchen-Schalke 04 e. V.",
+     "Königsblau",
+     "FC Gelsenkirchen-Schalke 04",
+     "Gelsenkirchen-Schalke 04",
+     "FC Gelsenkirchen-Schalke",
+     "Gelsenkirchen-Schalke",
+     "F.C. Schalke 04",
+     "F.C. Schalke",
+     "Schalke04",
+     "Schalke 0"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Hamburger SV",
+     "en": "Hamburger SV",
+     "ru": "Гамбург"
+    },
+    "name": "Hamburger SV",
+    "names": [
+     "Hamburger SV",
+     "HSV",
+     "Гамбург",
+     "Hamburger Sport-Verein",
+     "Hamburger",
+     "Hamburg SV",
+     "Hamburg Sport Club",
+     "Hamburg",
+     "H.S.V.",
+     "Hamburger S.V.",
+     "HamburgerSV",
+     "Hamburger Sport-Verein e. V.",
+     "HSV Hamburg"
+    ]
+   },
+   "id": "openligadb:83269",
+   "league": "Bundesliga",
+   "leagueLabel": {
+    "ru": "Бундеслига"
+   },
+   "source": "OpenLigaDB",
+   "sport": "soccer",
+   "start": 1797017400
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Frosinone Calcio",
+     "en": "Frosinone Calcio",
+     "ru": "Фрозиноне"
+    },
+    "name": "Frosinone",
+    "names": [
+     "Frosinone",
+     "Фрозиноне",
+     "Frosinone Calcio",
+     "Frosinone Football Club",
+     "Frosinone FC",
+     "Frosinone 1928"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Udinese Calcio",
+     "en": "Udinese Calcio",
+     "ru": "Удинезе"
+    },
+    "name": "Udinese",
+    "names": [
+     "Udinese",
+     "Udinese Calcio",
+     "Удинезе",
+     "Udinese Football",
+     "Udinese Football Club",
+     "Udinese FC",
+     "First Bianconeri of Italy"
+    ]
+   },
+   "id": "thesportsdb:2482281",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1797018300
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FC Toulouse",
+     "en": "Toulouse FC",
+     "ru": "Тулуза"
+    },
+    "name": "Toulouse",
+    "names": [
+     "Toulouse",
+     "FC Toulouse",
+     "Toulouse FC",
+     "Тулуза",
+     "ФК Тулуза",
+     "Toulouse Football Club",
+     "Toulouse F.C.",
+     "TFC"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "AJ Auxerre",
+     "en": "AJ Auxerre",
+     "ru": "Осер"
+    },
+    "name": "Auxerre",
+    "names": [
+     "Auxerre",
+     "AJ Auxerre",
+     "Осер",
+     "Association de la Jeunesse Auxerroise",
+     "ФК Осер",
+     "AJA",
+     "Les Icaunais"
+    ]
+   },
+   "id": "thesportsdb:2489585",
+   "league": "Ligue 1",
+   "leagueLabel": {
+    "ru": "Лига 1"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1797018300
   }
  ],
- "generated": 1796372359,
+ "generated": 1796419877,
  "leagues": [
   {
    "label": {

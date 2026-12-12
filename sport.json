@@ -4,246 +4,6 @@
   {
    "away": {
     "label": {
-     "de": "Amedspor",
-     "en": "Amed S.F.K.",
-     "ru": "Амед"
-    },
-    "name": "Amed",
-    "names": [
-     "Amed",
-     "Amedspor",
-     "Amed S.F.K.",
-     "Амед",
-     "Diyarbakır BB",
-     "Diyarbakir Büyüksehir Belediyespor",
-     "Diyarbakır Büyük Şehir Diskispor",
-     "Amed SFK",
-     "Amed SK",
-     "Diyarbakır Büyükşehir Belediyespor"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Çorum Belediyespor",
-     "en": "Çorum FK",
-     "ru": "Чорум"
-    },
-    "name": "Çorum",
-    "names": [
-     "Çorum",
-     "Çorum Belediyespor",
-     "Çorum FK"
-    ]
-   },
-   "id": "thesportsdb:2527857",
-   "league": "Süper Lig",
-   "leagueLabel": {
-    "en": "Turkish Süper Lig",
-    "ru": "Суперлига Турции"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1797008400
-  },
-  {
-   "away": {
-    "label": {
-     "de": "FC Schalke 04",
-     "en": "Schalke 04",
-     "ru": "Шальке 04"
-    },
-    "name": "FC Schalke 04",
-    "names": [
-     "FC Schalke 04",
-     "Schalke 04",
-     "FC Schalke",
-     "Schalke",
-     "S04",
-     "Шальке 04",
-     "Шальке",
-     "FC Gelsenkirchen-Schalke 04 e. V.",
-     "Gelsenkirchen-Schalke 04 e. V.",
-     "Königsblau",
-     "FC Gelsenkirchen-Schalke 04",
-     "Gelsenkirchen-Schalke 04",
-     "FC Gelsenkirchen-Schalke",
-     "Gelsenkirchen-Schalke",
-     "F.C. Schalke 04",
-     "F.C. Schalke",
-     "Schalke04",
-     "Schalke 0"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Hamburger SV",
-     "en": "Hamburger SV",
-     "ru": "Гамбург"
-    },
-    "name": "Hamburger SV",
-    "names": [
-     "Hamburger SV",
-     "HSV",
-     "Гамбург",
-     "Hamburger Sport-Verein",
-     "Hamburger",
-     "Hamburg SV",
-     "Hamburg Sport Club",
-     "Hamburg",
-     "H.S.V.",
-     "Hamburger S.V.",
-     "HamburgerSV",
-     "Hamburger Sport-Verein e. V.",
-     "HSV Hamburg"
-    ]
-   },
-   "id": "openligadb:83269",
-   "league": "Bundesliga",
-   "leagueLabel": {
-    "ru": "Бундеслига"
-   },
-   "source": "OpenLigaDB",
-   "sport": "soccer",
-   "start": 1797017400
-  },
-  {
-   "away": {
-    "label": {
-     "de": "Frosinone Calcio",
-     "en": "Frosinone Calcio",
-     "ru": "Фрозиноне"
-    },
-    "name": "Frosinone",
-    "names": [
-     "Frosinone",
-     "Фрозиноне",
-     "Frosinone Calcio",
-     "Frosinone Football Club",
-     "Frosinone FC",
-     "Frosinone 1928"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Udinese Calcio",
-     "en": "Udinese Calcio",
-     "ru": "Удинезе"
-    },
-    "name": "Udinese",
-    "names": [
-     "Udinese",
-     "Udinese Calcio",
-     "Удинезе",
-     "Udinese Football",
-     "Udinese Football Club",
-     "Udinese FC",
-     "First Bianconeri of Italy"
-    ]
-   },
-   "id": "thesportsdb:2482281",
-   "league": "Serie A",
-   "leagueLabel": {
-    "ru": "Серия А"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1797018300
-  },
-  {
-   "away": {
-    "label": {
-     "de": "FC Toulouse",
-     "en": "Toulouse FC",
-     "ru": "Тулуза"
-    },
-    "name": "Toulouse",
-    "names": [
-     "Toulouse",
-     "FC Toulouse",
-     "Toulouse FC",
-     "Тулуза",
-     "ФК Тулуза",
-     "Toulouse Football Club",
-     "Toulouse F.C.",
-     "TFC"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "AJ Auxerre",
-     "en": "AJ Auxerre",
-     "ru": "Осер"
-    },
-    "name": "Auxerre",
-    "names": [
-     "Auxerre",
-     "AJ Auxerre",
-     "Осер",
-     "Association de la Jeunesse Auxerroise",
-     "ФК Осер",
-     "AJA",
-     "Les Icaunais"
-    ]
-   },
-   "id": "thesportsdb:2489585",
-   "league": "Ligue 1",
-   "leagueLabel": {
-    "ru": "Лига 1"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1797018300
-  },
-  {
-   "away": {
-    "label": {
-     "de": "FC Sevilla",
-     "en": "Sevilla FC",
-     "ru": "Севилья"
-    },
-    "name": "Sevilla",
-    "names": [
-     "Sevilla",
-     "Sevilla FC",
-     "FC Sevilla",
-     "Севилья",
-     "Sevilla Futbol Club",
-     "Sevilla Fútbol Club",
-     "Sevilla F.C.",
-     "Sevilla Football Club",
-     "SevillaFC",
-     "SevillaF.C.",
-     "SFC",
-     "S.F.C."
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "FC Elche",
-     "en": "Elche CF",
-     "ru": "Эльче"
-    },
-    "name": "Elche",
-    "names": [
-     "Elche",
-     "Elche CF",
-     "FC Elche",
-     "Эльче",
-     "Elche Club de Futbol"
-    ]
-   },
-   "id": "thesportsdb:2506328",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1797019200
-  },
-  {
-   "away": {
-    "label": {
      "de": "Kasımpaşa Istanbul",
      "en": "Kasımpaşa S.K.",
      "ru": "Касымпаша"
@@ -3786,9 +3546,302 @@
    "source": "TheSportsDB",
    "sport": "soccer",
    "start": 1797537600
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Fenerbahçe Istanbul",
+     "en": "Fenerbahçe Istanbul",
+     "ru": "Фенербахче"
+    },
+    "name": "Fenerbahçe",
+    "names": [
+     "Fenerbahçe",
+     "Fenerbahçe Istanbul",
+     "Фенербахче",
+     "Fenerbahce",
+     "Fenerbahce S.K.",
+     "Fenerbahce SK",
+     "Fenerbahçe Spor Kulübü",
+     "Fenerbahce Spor Kulubu",
+     "Fenerbahçe Sports Club",
+     "Fenerbahce Sports Club",
+     "Fenerbahçe SK Football",
+     "Fenerbahçe Futbol A.Ş.",
+     "Fener",
+     "Fenerbahçe SK",
+     "Fenerbahçe Sport Klub"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Kasımpaşa Istanbul",
+     "en": "Kasımpaşa S.K.",
+     "ru": "Касымпаша"
+    },
+    "name": "Kasımpaşa",
+    "names": [
+     "Kasımpaşa",
+     "Касымпаша",
+     "Kasımpaşa S.K.",
+     "Kasımpaşa Istanbul",
+     "Kasımpaşa SK",
+     "Kasımpaşa Spor Kulübü"
+    ]
+   },
+   "id": "thesportsdb:2527865",
+   "league": "Süper Lig",
+   "leagueLabel": {
+    "en": "Turkish Süper Lig",
+    "ru": "Суперлига Турции"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1797613200
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Göztepe Izmir",
+     "en": "Göztepe S.K.",
+     "ru": "Гёзтепе"
+    },
+    "name": "Göztepe",
+    "names": [
+     "Göztepe",
+     "Гёзтепе",
+     "Göztepe S.K.",
+     "Göztepe Izmir",
+     "Göztepe SK",
+     "Göztepe A.Ş.",
+     "Göztepe Sportif Yatırımlar A.Ş.",
+     "Goztepe Izmir"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Amedspor",
+     "en": "Amed S.F.K.",
+     "ru": "Амед"
+    },
+    "name": "Amed",
+    "names": [
+     "Amed",
+     "Amedspor",
+     "Amed S.F.K.",
+     "Амед",
+     "Diyarbakır BB",
+     "Diyarbakir Büyüksehir Belediyespor",
+     "Diyarbakır Büyük Şehir Diskispor",
+     "Amed SFK",
+     "Amed SK",
+     "Diyarbakır Büyükşehir Belediyespor"
+    ]
+   },
+   "id": "thesportsdb:2527866",
+   "league": "Süper Lig",
+   "leagueLabel": {
+    "en": "Turkish Süper Lig",
+    "ru": "Суперлига Турции"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1797613200
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Lazio Rom",
+     "en": "SS Lazio",
+     "ru": "Лацио"
+    },
+    "name": "Lazio",
+    "names": [
+     "Lazio",
+     "SS Lazio",
+     "Лацио",
+     "Lazio Rom",
+     "Лацио Рим",
+     "ФК Лацио",
+     "Società Sportiva Lazio",
+     "Societa Sportiva Lazio",
+     "SSLazio",
+     "Lazio Sports Society",
+     "Sport Society Lazio",
+     "Sports Society Lazio",
+     "Lazio Sport Society",
+     "SSL",
+     "S.S.L.",
+     "S.S. Lazio",
+     "Lazio Calcio",
+     "S.S.Lazio"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Frosinone Calcio",
+     "en": "Frosinone Calcio",
+     "ru": "Фрозиноне"
+    },
+    "name": "Frosinone",
+    "names": [
+     "Frosinone",
+     "Фрозиноне",
+     "Frosinone Calcio",
+     "Frosinone Football Club",
+     "Frosinone FC",
+     "Frosinone 1928"
+    ]
+   },
+   "id": "thesportsdb:2482295",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1797615000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Werder Bremen",
+     "en": "SV Werder Bremen",
+     "ru": "Вердер"
+    },
+    "name": "SV Werder Bremen",
+    "names": [
+     "SV Werder Bremen",
+     "Werder Bremen",
+     "Bremen",
+     "Вердер",
+     "Werder",
+     "Die Werderaner",
+     "Die Grün-Weißen",
+     "The Green-Whites",
+     "Sportverein Werder Bremen von 1899 e. V.",
+     "Sportverein Werder Bremen"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FC Bayern München",
+     "en": "FC Bayern Munich",
+     "ru": "Бавария"
+    },
+    "name": "FC Bayern München",
+    "names": [
+     "FC Bayern München",
+     "Bayern München",
+     "Bayern",
+     "FC Bayern Munich",
+     "Bayern Munich",
+     "Бавария",
+     "FCB",
+     "FC Bayern",
+     "Fußball-Club Bayern München e. V.",
+     "Bayern Muenchen",
+     "Bayern Munchen",
+     "FC Bayern Muenchen",
+     "FC Bayern Munchen",
+     "FCBM",
+     "Munich",
+     "FCBM 1900",
+     "FCB Munich",
+     "Bayern of Munich",
+     "F.C. Bayern Munich",
+     "Die Bayernf",
+     "FC Hollywood",
+     "Hollywood",
+     "FC Bavaria Munich",
+     "Bavaria Munich",
+     "ФК Бавария Мюнхен",
+     "Бавария Мюнхен"
+    ]
+   },
+   "id": "openligadb:83273",
+   "league": "Bundesliga",
+   "leagueLabel": {
+    "ru": "Бундеслига"
+   },
+   "source": "OpenLigaDB",
+   "sport": "soccer",
+   "start": 1797622200
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Inter Mailand",
+     "en": "Inter Milan",
+     "ru": "Интер"
+    },
+    "name": "Inter Milan",
+    "names": [
+     "Inter Milan",
+     "Inter Mailand",
+     "Интернационале",
+     "Internazionale Milano",
+     "The Inter",
+     "Internazionale",
+     "FC Internazionale Milano",
+     "Football Club Inter Milan",
+     "I M",
+     "FCIM",
+     "F.C. Inter Milan",
+     "Inter Milano",
+     "F.C. Inter",
+     "Football Club Inter",
+     "Inter of Milan",
+     "Football Club Internazionale Milano",
+     "FCInter",
+     "FC Inter",
+     "Inter",
+     "Inter soccer club",
+     "F.C.I.M.",
+     "Inter Club",
+     "Inter FC",
+     "Inter Football Club",
+     "Internazionale Mailand",
+     "FC Internazionale Mailand",
+     "Fußball-Club Inter Mailand",
+     "Fußball-Club Internazionale Mailand",
+     "Fußball-Club Inter",
+     "FC Internazionale",
+     "Интер",
+     "Интер Милан",
+     "Миланский Интер"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "U.S. Lecce",
+     "en": "US Lecce",
+     "ru": "Лечче"
+    },
+    "name": "Lecce",
+    "names": [
+     "Lecce",
+     "US Lecce",
+     "U.S. Lecce",
+     "Лечче",
+     "Unione Sportiva Lecce",
+     "USLecce",
+     "U.S.Lecce",
+     "U.S.L.",
+     "Lecce Sports Union"
+    ]
+   },
+   "id": "thesportsdb:2482297",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1797623100
   }
  ],
- "generated": 1797006660,
+ "generated": 1797070219,
  "leagues": [
   {
    "label": {

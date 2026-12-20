@@ -4,119 +4,6 @@
   {
    "away": {
     "label": {
-     "de": "Juventus Turin",
-     "en": "Juventus FC",
-     "ru": "Ювентус"
-    },
-    "name": "Juventus",
-    "names": [
-     "Juventus",
-     "Juventus Turin",
-     "Ювентус",
-     "Juventus FC",
-     "Juventus of Turin",
-     "Juventus F.C.",
-     "JuventusFC",
-     "J.F.C.",
-     "JuventusF.C.",
-     "JuventusFootballClub"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "AS Rom",
-     "en": "AS Roma",
-     "ru": "Рома"
-    },
-    "name": "Roma",
-    "names": [
-     "Roma",
-     "AS Rom",
-     "AS Roma",
-     "Рома",
-     "Associazione Sportiva Roma",
-     "ASR",
-     "ASRoma",
-     "A.S.R",
-     "La Roma",
-     "A.S.Roma",
-     "ASR 1927",
-     "A.S.R 1927",
-     "The Wolfs",
-     "Rome Sport Association",
-     "A.S. Rome",
-     "A.S.Rome",
-     "A.S. Roma"
-    ]
-   },
-   "id": "thesportsdb:2482291",
-   "league": "Serie A",
-   "leagueLabel": {
-    "ru": "Серия А"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1797709500
-  },
-  {
-   "away": {
-    "label": {
-     "de": "Real Sociedad",
-     "en": "Real Sociedad",
-     "ru": "Реал Сосьедад"
-    },
-    "name": "Real Sociedad",
-    "names": [
-     "Real Sociedad",
-     "Реал Сосьедад",
-     "Real Sociedad de Futbol",
-     "Real Sociedad San Sebastian",
-     "Real Sociedad de Fútbol",
-     "Real Sociedad San Sebastián",
-     "Donostia Football Club",
-     "San Sebastián Foot-Ball Club",
-     "San Sebastian Foot-Ball Club"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "FC Barcelona",
-     "en": "FC Barcelona",
-     "ru": "Барселона"
-    },
-    "name": "Barcelona",
-    "names": [
-     "Barcelona",
-     "FC Barcelona",
-     "Барселона",
-     "Fútbol Club Barcelona",
-     "Barcelona FC",
-     "F.C. Barcelona",
-     "Barcelona Football Club",
-     "Football Club of Barcelona",
-     "FC Barcelona Football",
-     "Barcelona Football",
-     "FCBarcelona",
-     "F.C.B.",
-     "F.C.Barcelona",
-     "Football Club Barcelona",
-     "ФК Барселона",
-     "ФК «Барселона»",
-     "«Барселона»"
-    ]
-   },
-   "id": "thesportsdb:2506329",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1797710400
-  },
-  {
-   "away": {
-    "label": {
      "de": "Çorum Belediyespor",
      "en": "Çorum FK",
      "ru": "Чорум"
@@ -1676,7 +1563,7 @@
    "start": 1798315200
   }
  ],
- "generated": 1797718610,
+ "generated": 1797748395,
  "leagues": [
   {
    "label": {

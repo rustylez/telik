@@ -4,67 +4,6 @@
   {
    "away": {
     "label": {
-     "de": "Real Madrid",
-     "en": "Real Madrid Club de Fútbol",
-     "ru": "Реал Мадрид"
-    },
-    "name": "Real Madrid",
-    "names": [
-     "Real Madrid",
-     "Реал Мадрид",
-     "Real Madrid Club de Fútbol",
-     "Real Madrid Football Club",
-     "Real Madrid C.F.",
-     "RMCF",
-     "Real FC",
-     "Real",
-     "Royal Madrid Football Club",
-     "Real Madrid Club of Football",
-     "Real Football Club",
-     "Royal Madrid",
-     "Madrid Football Club",
-     "Madrid FC",
-     "Madrid",
-     "Real Madrid CF",
-     "ФК Реал Мадрид"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Deportivo A Coruña",
-     "en": "Deportivo de A Coruña",
-     "ru": "Депортиво Ла-Корунья"
-    },
-    "name": "Deportivo de A Coruña",
-    "names": [
-     "Deportivo de A Coruña",
-     "Deportivo A Coruña",
-     "Депортиво Ла-Корунья",
-     "Deportivo de La Coruña",
-     "Real Club Deportivo de La Coruña",
-     "Depor",
-     "Real Club Deportivo de A Coruña",
-     "Deportivo da Coruña",
-     "Deportivo La Coruña",
-     "RC Deportivo",
-     "Dépor",
-     "Deportivo",
-     "Real Club Deportivo de La Coruña S.A.D.",
-     "R.C. Deportivo de La Coruña"
-    ]
-   },
-   "id": "thesportsdb:2506335",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1797796800
-  },
-  {
-   "away": {
-    "label": {
      "de": "Kocaelispor",
      "en": "Kocaelispor",
      "ru": "Коджаэлиспор"
@@ -726,7 +665,7 @@
    "start": 1798398000
   }
  ],
- "generated": 1797805924,
+ "generated": 1797837679,
  "leagues": [
   {
    "label": {

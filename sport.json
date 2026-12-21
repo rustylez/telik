@@ -4,43 +4,6 @@
   {
    "away": {
     "label": {
-     "de": "Kocaelispor",
-     "en": "Kocaelispor",
-     "ru": "Коджаэлиспор"
-    },
-    "name": "Kocaelispor",
-    "names": [
-     "Kocaelispor",
-     "Коджаэлиспор"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Trabzonspor",
-     "en": "Trabzonspor",
-     "ru": "Трабзонспор"
-    },
-    "name": "Trabzonspor",
-    "names": [
-     "Trabzonspor",
-     "Трабзонспор",
-     "Trabzonspor Kulübü",
-     "Трабзонспор Трабзон"
-    ]
-   },
-   "id": "thesportsdb:2527864",
-   "league": "Süper Lig",
-   "leagueLabel": {
-    "en": "Turkish Süper Lig",
-    "ru": "Суперлига Турции"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1797872400
-  },
-  {
-   "away": {
-    "label": {
      "de": "Aston Villa",
      "en": "Aston Villa F.C.",
      "ru": "Астон Вилла"
@@ -665,7 +628,7 @@
    "start": 1798398000
   }
  ],
- "generated": 1797837679,
+ "generated": 1797872280,
  "leagues": [
   {
    "label": {

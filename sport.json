@@ -4,102 +4,6 @@
   {
    "away": {
     "label": {
-     "de": "Aston Villa",
-     "en": "Aston Villa F.C.",
-     "ru": "Астон Вилла"
-    },
-    "name": "Aston Villa",
-    "names": [
-     "Aston Villa",
-     "Aston Villa F.C.",
-     "Астон Вилла",
-     "Aston Villa Football Club",
-     "Aston Villa FC",
-     "Villa",
-     "The Villans",
-     "The Villa",
-     "AVFC"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "FC Chelsea",
-     "en": "Chelsea F.C.",
-     "ru": "Челси"
-    },
-    "name": "Chelsea",
-    "names": [
-     "Chelsea",
-     "Chelsea F.C.",
-     "FC Chelsea",
-     "Челси",
-     "Chelsea Football Club",
-     "Chelsea FC",
-     "The Blues",
-     "The Pensioners",
-     "CFC",
-     "Chelsea London"
-    ]
-   },
-   "id": "thesportsdb:2494153",
-   "league": "Premier League",
-   "leagueLabel": {
-    "ru": "Премьер-лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1797883200
-  },
-  {
-   "away": {
-    "label": {
-     "de": "Betis Sevilla",
-     "en": "Real Betis Balompié",
-     "ru": "Реал Бетис"
-    },
-    "name": "Real Betis",
-    "names": [
-     "Real Betis",
-     "Real Betis Balompié",
-     "Betis Sevilla",
-     "Реал Бетис",
-     "balompédicos",
-     "Real Betis football",
-     "Real Betis Soccer",
-     "Real Betis Balompié S.A.D.",
-     "Betis",
-     "Real Betis Sevilla",
-     "Real Betis Balompie"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Athletic Bilbao",
-     "en": "Athletic Club",
-     "ru": "Атлетик Бильбао"
-    },
-    "name": "Athletic Bilbao",
-    "names": [
-     "Athletic Bilbao",
-     "Athletic Club",
-     "Атлетик Бильбао",
-     "Vizcaya de Bilbao",
-     "Athletic Club de Bilbao",
-     "Athletic"
-    ]
-   },
-   "id": "thesportsdb:2506330",
-   "league": "La Liga",
-   "leagueLabel": {
-    "ru": "Ла Лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1797883200
-  },
-  {
-   "away": {
-    "label": {
      "de": "Leeds United",
      "en": "Leeds United F.C.",
      "ru": "Лидс Юнайтед"
@@ -628,7 +532,7 @@
    "start": 1798398000
   }
  ],
- "generated": 1797872280,
+ "generated": 1797903279,
  "leagues": [
   {
    "label": {

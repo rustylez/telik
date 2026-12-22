@@ -534,6 +534,175 @@
   {
    "away": {
     "label": {
+     "de": "Brighton & Hove Albion",
+     "en": "Brighton & Hove Albion F.C.",
+     "ru": "Брайтон энд Хоув Альбион"
+    },
+    "name": "Brighton and Hove Albion",
+    "names": [
+     "Brighton and Hove Albion",
+     "Brighton & Hove Albion F.C.",
+     "Brighton & Hove Albion",
+     "Брайтон энд Хоув Альбион",
+     "Brighton and Hove Albion F.C.",
+     "Brighton & Hove Albion Football Club",
+     "Brighton and Hove Albion Football Club",
+     "Brighton & Hove",
+     "Brighton and Hove Albion FC",
+     "Brighton & Hove Albion FC",
+     "Brighton",
+     "Brighton and Hove",
+     "The Seagulls",
+     "Albion",
+     "BHAFC",
+     "Brighton F.C.",
+     "Brighton FC",
+     "BHA"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Tottenham Hotspur",
+     "en": "Tottenham Hotspur F.C.",
+     "ru": "Тоттенхэм Хотспур"
+    },
+    "name": "Tottenham Hotspur",
+    "names": [
+     "Tottenham Hotspur",
+     "Tottenham Hotspur F.C.",
+     "Тоттенхэм Хотспур",
+     "Tottenham Hotspur Football Club",
+     "THFC",
+     "Spurs",
+     "The Lilywhites",
+     "Tottenham Hotspur FC",
+     "Tottenham",
+     "Hotspur",
+     "Тоттенхэм"
+    ]
+   },
+   "id": "thesportsdb:2494174",
+   "league": "Premier League",
+   "leagueLabel": {
+    "ru": "Премьер-лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798572600
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Leeds United",
+     "en": "Leeds United F.C.",
+     "ru": "Лидс Юнайтед"
+    },
+    "name": "Leeds United",
+    "names": [
+     "Leeds United",
+     "Leeds United F.C.",
+     "Лидс Юнайтед",
+     "ФК «Лидс Юнайтед»",
+     "«Лидс Юнайтед»",
+     "Leeds United A.F.C.",
+     "Leeds United LFC",
+     "Leeds United Football Club",
+     "Leeds United FC",
+     "Leeds United Association Football Club",
+     "Leeds United AFC",
+     "Leeds",
+     "United",
+     "The Peacocks",
+     "LUFC",
+     "L.U.F.C.",
+     "Leeds Utd",
+     "LeedsUnited"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Hull City",
+     "en": "Hull City A.F.C.",
+     "ru": "Халл Сити"
+    },
+    "name": "Hull City",
+    "names": [
+     "Hull City",
+     "Hull City A.F.C.",
+     "Халл Сити",
+     "Hull City Association Football Club",
+     "Hull City AFC",
+     "Hull",
+     "The Tigers",
+     "City",
+     "HCAFC"
+    ]
+   },
+   "id": "thesportsdb:2494177",
+   "league": "Premier League",
+   "leagueLabel": {
+    "ru": "Премьер-лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798572600
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Manchester City",
+     "en": "Manchester City F.C.",
+     "ru": "Манчестер Сити"
+    },
+    "name": "Manchester City",
+    "names": [
+     "Manchester City",
+     "Manchester City F.C.",
+     "Манчестер Сити",
+     "Manchester City Football Club",
+     "The Citizens",
+     "Manchester City FC",
+     "Man City",
+     "Manchester City F.C. Soccer",
+     "Citizens",
+     "Sky Blues",
+     "MCFC",
+     "City",
+     "The Sky Blues",
+     "The Blues"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FC Everton",
+     "en": "Everton F.C.",
+     "ru": "Эвертон"
+    },
+    "name": "Everton",
+    "names": [
+     "Everton",
+     "Everton F.C.",
+     "FC Everton",
+     "Эвертон",
+     "Everton Football Club",
+     "The Blues",
+     "Everton FC",
+     "The Toffees",
+     "EFC"
+    ]
+   },
+   "id": "thesportsdb:2494173",
+   "league": "Premier League",
+   "leagueLabel": {
+    "ru": "Премьер-лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798575300
+  },
+  {
+   "away": {
+    "label": {
      "de": "CFC Genua",
      "en": "Genoa CFC",
      "ru": "Дженоа"
@@ -3163,7 +3332,7 @@
    "start": 1800561600
   }
  ],
- "generated": 1797951893,
+ "generated": 1797983588,
  "leagues": [
   {
    "label": {

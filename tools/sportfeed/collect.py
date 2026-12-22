@@ -45,6 +45,8 @@ from pathlib import Path
 # The services ask clients to name themselves with a way to reach them.
 USER_AGENT = "telik-sportfeed/1 (https://github.com/rustylez/telik)"
 DAYS_AHEAD = 7
+# A league that pauses longer gets its next match day instead, so Telik can say when it goes on.
+PAUSE_DAYS_AHEAD = 60
 # A match that began this long ago may still be running; Telik drops older ones itself.
 HOURS_BACK = 4
 LANGUAGES = ("de", "ru", "en")
@@ -107,6 +109,21 @@ def in_window(start, now):
     return now - timedelta(hours=HOURS_BACK) <= start <= now + timedelta(days=DAYS_AHEAD)
 
 
+def upcoming(events, now):
+    """The events of the coming days; if none is still to begin, also those of the league's next match day."""
+    def start(event):
+        return datetime.fromtimestamp(event["start"], timezone.utc)
+
+    near = [event for event in events if in_window(start(event), now)]
+    if any(start(event) > now for event in near):
+        return near
+    later = [event for event in events if now < start(event) <= now + timedelta(days=PAUSE_DAYS_AHEAD)]
+    if not later:
+        return near
+    first = min(start(event) for event in later).date()
+    return near + [event for event in later if start(event).date() == first]
+
+
 def side(name, sport, wikidata=None, more=(), country=None):
     """A team as the source names it; "wikidata", "sport" and "country" are taken out again once the names are added."""
     return {"name": name, "names": [n for n in (name, *more) if n], "wikidata": wikidata or None, "sport": sport, "country": country}
@@ -117,8 +134,6 @@ def openligadb(shortcut, now):
     events = []
     for match in fetch(f"https://api.openligadb.de/getmatchdata/{shortcut}/{season(now)}"):
         start = datetime.strptime(match["matchDateTimeUTC"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
-        if not in_window(start, now):
-            continue
         home, away = match["team1"], match["team2"]
         events.append({
             "id": f"openligadb:{match['matchID']}",
@@ -132,7 +147,7 @@ def openligadb(shortcut, now):
         })
     # One request per league a day; a pause between them all the same.
     time.sleep(1)
-    return events
+    return upcoming(events, now)
 
 
 def thesportsdb_fetch(query):
@@ -164,8 +179,6 @@ def thesportsdb(league_id, now):
             if not match.get("strTimestamp") or match.get("strPostponed") == "yes":
                 continue
             start = datetime.strptime(match["strTimestamp"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
-            if not in_window(start, now):
-                continue
             events.append({
                 "id": f"thesportsdb:{match['idEvent']}",
                 "source": "TheSportsDB",
@@ -176,7 +189,7 @@ def thesportsdb(league_id, now):
                 "home": side(match["strHomeTeam"], sport, country=country),
                 "away": side(match["strAwayTeam"], sport, country=country),
             })
-    return events
+    return upcoming(events, now)
 
 
 def wikidata_search(name, sport, country):
@@ -326,7 +339,7 @@ def main():
             events += collect(key, now)
         except (OSError, ValueError, KeyError) as error:
             # The source is down, slow or answers something else today: the last run's fixtures stay.
-            old = [event for event in before if event.get("league") == league and in_window(datetime.fromtimestamp(event["start"], timezone.utc), now)]
+            old = upcoming([event for event in before if event.get("league") == league], now)
             kept += old
             print(f"{league}: not read ({type(error).__name__}: {error}); {len(old)} fixtures kept from the last run")
 

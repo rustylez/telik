@@ -703,6 +703,367 @@
   {
    "away": {
     "label": {
+     "de": "AFC Sunderland",
+     "en": "Sunderland A.F.C.",
+     "ru": "Сандерленд"
+    },
+    "name": "Sunderland",
+    "names": [
+     "Sunderland",
+     "Sunderland A.F.C.",
+     "AFC Sunderland",
+     "Сандерленд",
+     "Sunderland Association Football Club",
+     "The Black Cats",
+     "Sunderland AFC",
+     "SAFC"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Manchester United",
+     "en": "Manchester United F.C.",
+     "ru": "Манчестер Юнайтед"
+    },
+    "name": "Manchester United",
+    "names": [
+     "Manchester United",
+     "Manchester United F.C.",
+     "Манчестер Юнайтед",
+     "Man United",
+     "MUFC",
+     "Manchester United Football Club",
+     "Manchester United FC",
+     "Man Utd",
+     "Red Devils",
+     "Man U",
+     "United",
+     "ManU",
+     "Newton Heath FC",
+     "Newton Heath",
+     "Newton Heath F.C.",
+     "Man U.",
+     "ManUtd",
+     "Manchester Utd.",
+     "Красные Дьяволы",
+     "ФК МЮ",
+     "Ман Ютд",
+     "Ман Юнайтед",
+     "МЮН",
+     "Красные"
+    ]
+   },
+   "id": "thesportsdb:2494170",
+   "league": "Premier League",
+   "leagueLabel": {
+    "ru": "Премьер-лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798659000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Nottingham Forest",
+     "en": "Nottingham Forest F.C.",
+     "ru": "Ноттингем Форест"
+    },
+    "name": "Nottingham Forest",
+    "names": [
+     "Nottingham Forest",
+     "Nottingham Forest F.C.",
+     "Ноттингем Форест",
+     "Nottingham Forest Football Club",
+     "Nottingham Forest FC",
+     "Forest",
+     "The Reds",
+     "Tricky Trees",
+     "NFFC",
+     "Nottm Forest"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Newcastle United",
+     "en": "Newcastle United F.C.",
+     "ru": "Ньюкасл Юнайтед"
+    },
+    "name": "Newcastle United",
+    "names": [
+     "Newcastle United",
+     "Newcastle United F.C.",
+     "Ньюкасл Юнайтед",
+     "Newcastle United Football Club",
+     "Newcastle United FC",
+     "Newcastle",
+     "The Magpies",
+     "NUFC"
+    ]
+   },
+   "id": "thesportsdb:2494171",
+   "league": "Premier League",
+   "leagueLabel": {
+    "ru": "Премьер-лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798659000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FC Arsenal",
+     "en": "Arsenal F.C.",
+     "ru": "Арсенал"
+    },
+    "name": "Arsenal",
+    "names": [
+     "Arsenal",
+     "Arsenal F.C.",
+     "FC Arsenal",
+     "Арсенал",
+     "AFC",
+     "Arsenal Football Club",
+     "The Arsenal",
+     "The Ars",
+     "The Arsenal F.C.",
+     "The Arsenal FC",
+     "A.F.C.",
+     "Arsenal London"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FC Fulham",
+     "en": "Fulham F.C.",
+     "ru": "Фулхэм"
+    },
+    "name": "Fulham",
+    "names": [
+     "Fulham",
+     "Fulham F.C.",
+     "FC Fulham",
+     "Фулхэм",
+     "Fulham Football Club",
+     "Fulham FC",
+     "The Cottagers",
+     "FFC"
+    ]
+   },
+   "id": "thesportsdb:2494172",
+   "league": "Premier League",
+   "leagueLabel": {
+    "ru": "Премьер-лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798659000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "AFC Bournemouth",
+     "en": "AFC Bournemouth",
+     "ru": "Борнмут"
+    },
+    "name": "Bournemouth",
+    "names": [
+     "Bournemouth",
+     "AFC Bournemouth",
+     "Борнмут",
+     "Bournemouth and Boscombe Athletic F.C.",
+     "Bournemouth and Boscombe Athletic",
+     "Boscombe F.C.",
+     "Boscombe",
+     "Boscombe Football Club",
+     "Boscombe FC",
+     "Bournemouth and Boscombe Athletic FC",
+     "The Cherries",
+     "A.F.C. Bournemouth",
+     "AFCB"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Crystal Palace",
+     "en": "Crystal Palace F.C.",
+     "ru": "Кристал Пэлас"
+    },
+    "name": "Crystal Palace",
+    "names": [
+     "Crystal Palace",
+     "Crystal Palace F.C.",
+     "Кристал Пэлас",
+     "Crystal Palace Football Club",
+     "Crystal Palace FC",
+     "Palace",
+     "The Eagles",
+     "The Glaziers",
+     "CPFC"
+    ]
+   },
+   "id": "thesportsdb:2494175",
+   "league": "Premier League",
+   "leagueLabel": {
+    "ru": "Премьер-лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798659000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FC Brentford",
+     "en": "Brentford F.C.",
+     "ru": "Брентфорд"
+    },
+    "name": "Brentford",
+    "names": [
+     "Brentford",
+     "Brentford F.C.",
+     "FC Brentford",
+     "Брентфорд",
+     "Brentford Football Club",
+     "Brentford FC",
+     "The Bees",
+     "BFC"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Coventry City",
+     "en": "Coventry City F.C.",
+     "ru": "Ковентри Сити"
+    },
+    "name": "Coventry City",
+    "names": [
+     "Coventry City",
+     "Coventry City F.C.",
+     "Ковентри Сити",
+     "Coventry City Football Club",
+     "Coventry City FC",
+     "Coventry",
+     "City",
+     "CCFC",
+     "Sky Blues"
+    ]
+   },
+   "id": "thesportsdb:2494179",
+   "league": "Premier League",
+   "leagueLabel": {
+    "ru": "Премьер-лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798659000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FC Chelsea",
+     "en": "Chelsea F.C.",
+     "ru": "Челси"
+    },
+    "name": "Chelsea",
+    "names": [
+     "Chelsea",
+     "Chelsea F.C.",
+     "FC Chelsea",
+     "Челси",
+     "Chelsea Football Club",
+     "Chelsea FC",
+     "The Blues",
+     "The Pensioners",
+     "CFC",
+     "Chelsea London"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Ipswich Town",
+     "en": "Ipswich Town F.C.",
+     "ru": "Ипсвич Таун"
+    },
+    "name": "Ipswich Town",
+    "names": [
+     "Ipswich Town",
+     "Ipswich Town F.C.",
+     "Ипсвич Таун",
+     "Ipswich Town Football Club",
+     "Ipswich Town FC",
+     "Ipswich",
+     "The Blues",
+     "The Tractor Boys",
+     "Town",
+     "ITFC"
+    ]
+   },
+   "id": "thesportsdb:2494176",
+   "league": "Premier League",
+   "leagueLabel": {
+    "ru": "Премьер-лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798661700
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FC Liverpool",
+     "en": "Liverpool F.C.",
+     "ru": "Ливерпуль"
+    },
+    "name": "Liverpool",
+    "names": [
+     "Liverpool",
+     "Liverpool F.C.",
+     "Ливерпуль",
+     "FC Liverpool",
+     "ФК Ливерпуль",
+     "ФК «Ливерпуль»",
+     "«Ливерпуль»",
+     "Мерсисайдцы",
+     "F.C. Liverpool",
+     "The Reds",
+     "LiverpoolFC",
+     "LiverpoolF.C.",
+     "L.F.C."
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Aston Villa",
+     "en": "Aston Villa F.C.",
+     "ru": "Астон Вилла"
+    },
+    "name": "Aston Villa",
+    "names": [
+     "Aston Villa",
+     "Aston Villa F.C.",
+     "Астон Вилла",
+     "Aston Villa Football Club",
+     "Aston Villa FC",
+     "Villa",
+     "The Villans",
+     "The Villa",
+     "AVFC"
+    ]
+   },
+   "id": "thesportsdb:2494178",
+   "league": "Premier League",
+   "leagueLabel": {
+    "ru": "Премьер-лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798661700
+  },
+  {
+   "away": {
+    "label": {
      "de": "CFC Genua",
      "en": "Genoa CFC",
      "ru": "Дженоа"
@@ -3332,7 +3693,7 @@
    "start": 1800561600
   }
  ],
- "generated": 1798037936,
+ "generated": 1798069518,
  "leagues": [
   {
    "label": {

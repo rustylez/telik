@@ -1438,6 +1438,273 @@
   {
    "away": {
     "label": {
+     "de": "US Sassuolo Calcio",
+     "en": "US Sassuolo Calcio",
+     "ru": "Сассуоло"
+    },
+    "name": "Sassuolo",
+    "names": [
+     "Sassuolo",
+     "US Sassuolo Calcio",
+     "Сассуоло",
+     "Sassuolo Calcio",
+     "U.S. Sassuolo Calcio",
+     "Unione Sportiva Sassuolo Calcio"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Inter Mailand",
+     "en": "Inter Milan",
+     "ru": "Интер"
+    },
+    "name": "Inter Milan",
+    "names": [
+     "Inter Milan",
+     "Inter Mailand",
+     "Интернационале",
+     "Internazionale Milano",
+     "The Inter",
+     "Internazionale",
+     "FC Internazionale Milano",
+     "Football Club Inter Milan",
+     "I M",
+     "FCIM",
+     "F.C. Inter Milan",
+     "Inter Milano",
+     "F.C. Inter",
+     "Football Club Inter",
+     "Inter of Milan",
+     "Football Club Internazionale Milano",
+     "FCInter",
+     "FC Inter",
+     "Inter",
+     "Inter soccer club",
+     "F.C.I.M.",
+     "Inter Club",
+     "Inter FC",
+     "Inter Football Club",
+     "Internazionale Mailand",
+     "FC Internazionale Mailand",
+     "Fußball-Club Inter Mailand",
+     "Fußball-Club Internazionale Mailand",
+     "Fußball-Club Inter",
+     "FC Internazionale",
+     "Интер",
+     "Интер Милан",
+     "Миланский Интер"
+    ]
+   },
+   "id": "thesportsdb:2482304",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798975800
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FC Sevilla",
+     "en": "Sevilla FC",
+     "ru": "Севилья"
+    },
+    "name": "Sevilla",
+    "names": [
+     "Sevilla",
+     "Sevilla FC",
+     "FC Sevilla",
+     "Севилья",
+     "Sevilla Futbol Club",
+     "Sevilla Fútbol Club",
+     "Sevilla F.C.",
+     "Sevilla Football Club",
+     "SevillaFC",
+     "SevillaF.C.",
+     "SFC",
+     "S.F.C."
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FC Villarreal",
+     "en": "Villarreal CF",
+     "ru": "Вильярреал"
+    },
+    "name": "Villarreal",
+    "names": [
+     "Villarreal",
+     "Villarreal CF",
+     "FC Villarreal",
+     "Вильярреал",
+     "Villarreal Club de Futbol",
+     "Villarreal Club Football",
+     "Villarreal 1923",
+     "Villarreal Club de Fútbol 1923",
+     "Villarreal Club de Fútbol",
+     "Villarreal Club of Football",
+     "Villarreal CF 1923",
+     "Villarreal C.F.",
+     "VCF"
+    ]
+   },
+   "id": "thesportsdb:2506339",
+   "league": "La Liga",
+   "leagueLabel": {
+    "ru": "Ла Лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798981200
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Atalanta Bergamo",
+     "en": "Atalanta BC",
+     "ru": "Аталанта"
+    },
+    "name": "Atalanta",
+    "names": [
+     "Atalanta",
+     "Atalanta BC",
+     "Atalanta Bergamo",
+     "Аталанта",
+     "Atalanta Bergamasca Calcio",
+     "Atalanta B.C.",
+     "AtalantaBC",
+     "AtalantaB.C."
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Udinese Calcio",
+     "en": "Udinese Calcio",
+     "ru": "Удинезе"
+    },
+    "name": "Udinese",
+    "names": [
+     "Udinese",
+     "Udinese Calcio",
+     "Удинезе",
+     "Udinese Football",
+     "Udinese Football Club",
+     "Udinese FC",
+     "First Bianconeri of Italy"
+    ]
+   },
+   "id": "thesportsdb:2482299",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798984800
+  },
+  {
+   "away": {
+    "label": {
+     "de": "U.S. Lecce",
+     "en": "US Lecce",
+     "ru": "Лечче"
+    },
+    "name": "Lecce",
+    "names": [
+     "Lecce",
+     "US Lecce",
+     "U.S. Lecce",
+     "Лечче",
+     "Unione Sportiva Lecce",
+     "USLecce",
+     "U.S.Lecce",
+     "U.S.L.",
+     "Lecce Sports Union"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Como 1907",
+     "en": "Como 1907",
+     "ru": "Комо"
+    },
+    "name": "Como",
+    "names": [
+     "Como",
+     "Комо",
+     "Como 1907",
+     "Calcio Como",
+     "Como Calcio",
+     "F.C. Como"
+    ]
+   },
+   "id": "thesportsdb:2482306",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798984800
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Olympique Lyon",
+     "en": "Olympique Lyonnais",
+     "ru": "Лион"
+    },
+    "name": "Lyon",
+    "names": [
+     "Lyon",
+     "Olympique Lyonnais",
+     "Olympique Lyon",
+     "Олимпик",
+     "O. Lyon",
+     "O. Lyonnais",
+     "O.L.",
+     "Олимпик Лион",
+     "Лион"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Le Mans FC",
+     "en": "Le Mans F.C.",
+     "ru": "Ле-Ман"
+    },
+    "name": "Le Mans",
+    "names": [
+     "Le Mans",
+     "Le Mans FC",
+     "Le Mans F.C.",
+     "Ле-Ман",
+     "FC Le Mans",
+     "Le Mans UC",
+     "Le Mans UC 72",
+     "UC Le Mans",
+     "UC 72 Le Mans",
+     "Ле Ман",
+     "Le MUC",
+     "Le Mans Football Club",
+     "Le Mans U.C. 72",
+     "Le Mans U.C."
+    ]
+   },
+   "id": "thesportsdb:2489595",
+   "league": "Ligue 1",
+   "leagueLabel": {
+    "ru": "Лига 1"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1798984800
+  },
+  {
+   "away": {
+    "label": {
      "de": "1. FSV Mainz 05",
      "en": "1. FSV Mainz 05",
      "ru": "Майнц 05"
@@ -2974,7 +3241,7 @@
    "start": 1800561600
   }
  ],
- "generated": 1798356119,
+ "generated": 1798382509,
  "leagues": [
   {
    "label": {

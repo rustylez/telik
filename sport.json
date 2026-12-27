@@ -4,58 +4,6 @@
   {
    "away": {
     "label": {
-     "de": "Manchester City",
-     "en": "Manchester City F.C.",
-     "ru": "Манчестер Сити"
-    },
-    "name": "Manchester City",
-    "names": [
-     "Manchester City",
-     "Manchester City F.C.",
-     "Манчестер Сити",
-     "Manchester City Football Club",
-     "The Citizens",
-     "Manchester City FC",
-     "Man City",
-     "Manchester City F.C. Soccer",
-     "Citizens",
-     "Sky Blues",
-     "MCFC",
-     "City",
-     "The Sky Blues",
-     "The Blues"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Newcastle United",
-     "en": "Newcastle United F.C.",
-     "ru": "Ньюкасл Юнайтед"
-    },
-    "name": "Newcastle United",
-    "names": [
-     "Newcastle United",
-     "Newcastle United F.C.",
-     "Ньюкасл Юнайтед",
-     "Newcastle United Football Club",
-     "Newcastle United FC",
-     "Newcastle",
-     "The Magpies",
-     "NUFC"
-    ]
-   },
-   "id": "thesportsdb:2494161",
-   "league": "Premier League",
-   "leagueLabel": {
-    "ru": "Премьер-лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1798315200
-  },
-  {
-   "away": {
-    "label": {
      "de": "FC Chelsea",
      "en": "Chelsea F.C.",
      "ru": "Челси"
@@ -3026,7 +2974,7 @@
    "start": 1800561600
   }
  ],
- "generated": 1798325449,
+ "generated": 1798356119,
  "leagues": [
   {
    "label": {

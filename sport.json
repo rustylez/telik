@@ -2524,6 +2524,55 @@
   {
    "away": {
     "label": {
+     "de": "Deportivo Alavés",
+     "en": "Deportivo Alavés",
+     "ru": "Алавес"
+    },
+    "name": "Deportivo Alavés",
+    "names": [
+     "Deportivo Alavés",
+     "Алавес",
+     "Deportivo Alaves",
+     "Alavés",
+     "Alaves",
+     "Deportivo Alaves Soccer",
+     "Alaves Football",
+     "Alaves Soccer"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Betis Sevilla",
+     "en": "Real Betis Balompié",
+     "ru": "Реал Бетис"
+    },
+    "name": "Real Betis",
+    "names": [
+     "Real Betis",
+     "Real Betis Balompié",
+     "Betis Sevilla",
+     "Реал Бетис",
+     "balompédicos",
+     "Real Betis football",
+     "Real Betis Soccer",
+     "Real Betis Balompié S.A.D.",
+     "Betis",
+     "Real Betis Sevilla",
+     "Real Betis Balompie"
+    ]
+   },
+   "id": "thesportsdb:2506345",
+   "league": "La Liga",
+   "leagueLabel": {
+    "ru": "Ла Лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1799092800
+  },
+  {
+   "away": {
+    "label": {
      "de": "1. FSV Mainz 05",
      "en": "1. FSV Mainz 05",
      "ru": "Майнц 05"
@@ -4060,7 +4109,7 @@
    "start": 1800561600
   }
  ],
- "generated": 1798445884,
+ "generated": 1798500309,
  "leagues": [
   {
    "label": {

@@ -2573,6 +2573,188 @@
   {
    "away": {
     "label": {
+     "de": "AC Monza",
+     "en": "AC Monza",
+     "ru": "Монца"
+    },
+    "name": "Monza",
+    "names": [
+     "Monza",
+     "Монца",
+     "AC Monza",
+     "A.C. Monza Brianza",
+     "A.C. Monza",
+     "A C Monza Brianza 1912",
+     "A C Monza Brianza",
+     "A. C. Monza Brianza 1912",
+     "A. C. Monza Brianza",
+     "AC Monza Brianza 1912",
+     "Monza Brianza 1912",
+     "AC Monza Brianza",
+     "Monza Brianza",
+     "Associazione Calcio Monza Brianza 1912",
+     "Associazione Calcio Monza Brianza",
+     "Monza Calcio",
+     "A.C. Monza Brianza 1912",
+     "S.S. Monza 1912 Srl",
+     "Società Sportiva Monza 1912",
+     "Società Sportiva Monza",
+     "S.S. Monza",
+     "Società Sportiva Monza 1912 Srl",
+     "Associazione Calcio Monza",
+     "A.C.M.",
+     "ACM",
+     "ACMonza",
+     "Biancorossi",
+     "Calcio Monza"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "CFC Genua",
+     "en": "Genoa CFC",
+     "ru": "Дженоа"
+    },
+    "name": "Genoa",
+    "names": [
+     "Genoa",
+     "Genoa CFC",
+     "CFC Genua",
+     "Дженоа",
+     "Genoa Cricket and Football Club s.p.a",
+     "Genoa C.F.C."
+    ]
+   },
+   "id": "thesportsdb:2482312",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1799170200
+  },
+  {
+   "away": {
+    "label": {
+     "de": "AS Rom",
+     "en": "AS Roma",
+     "ru": "Рома"
+    },
+    "name": "Roma",
+    "names": [
+     "Roma",
+     "AS Rom",
+     "AS Roma",
+     "Рома",
+     "Associazione Sportiva Roma",
+     "ASR",
+     "ASRoma",
+     "A.S.R",
+     "La Roma",
+     "A.S.Roma",
+     "ASR 1927",
+     "A.S.R 1927",
+     "The Wolfs",
+     "Rome Sport Association",
+     "A.S. Rome",
+     "A.S.Rome",
+     "A.S. Roma"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FC Venedig",
+     "en": "Venezia F.C.",
+     "ru": "Венеция"
+    },
+    "name": "Venezia",
+    "names": [
+     "Venezia",
+     "FC Venedig",
+     "Venedig",
+     "Venezia F.C.",
+     "Венеция",
+     "SSC Venedig",
+     "Venedig FC",
+     "Venezia FC",
+     "Venezia Football Club",
+     "Venice Football Club",
+     "Venice FC",
+     "Venice",
+     "VFC",
+     "VeneziaMestre FC",
+     "VeneziaMestre",
+     "Arancioneroverdi"
+    ]
+   },
+   "id": "thesportsdb:2482316",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1799170200
+  },
+  {
+   "away": {
+    "label": {
+     "de": "AC Florenz",
+     "en": "ACF Fiorentina",
+     "ru": "Фиорентина"
+    },
+    "name": "Fiorentina",
+    "names": [
+     "Fiorentina",
+     "Фиорентина",
+     "ACF Fiorentina",
+     "AC Florenz",
+     "Florenz",
+     "Associazione Calcio Fiorentina",
+     "A.C. Fiorentina",
+     "AC Fiorentina",
+     "A.C.F.Fiorentina",
+     "Florentia Viola",
+     "A.C.F.",
+     "ACF"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "AC Milan",
+     "en": "AC Milan",
+     "ru": "Милан"
+    },
+    "name": "AC Milan",
+    "names": [
+     "AC Milan",
+     "Milan",
+     "Милан",
+     "Associazione Calcio Milan",
+     "Association Football Milan",
+     "ACMilan",
+     "A.C. Milan",
+     "A.C.M.",
+     "ACM",
+     "A.C.Milan",
+     "ФК Милан",
+     "AC Mailand",
+     "Mailand"
+    ]
+   },
+   "id": "thesportsdb:2482310",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1799178300
+  },
+  {
+   "away": {
+    "label": {
      "de": "1. FSV Mainz 05",
      "en": "1. FSV Mainz 05",
      "ru": "Майнц 05"
@@ -4107,9 +4289,435 @@
    "source": "TheSportsDB",
    "sport": "soccer",
    "start": 1800561600
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FK Rostow",
+     "en": "FC Rostov",
+     "ru": "Ростов"
+    },
+    "name": "Rostov",
+    "names": [
+     "Rostov",
+     "FK Rostow",
+     "Rostow",
+     "Ростов",
+     "FC Rostov",
+     "FK Rostov",
+     "FC Rostow",
+     "Rostselmasch Rostow",
+     "ФК Ростов",
+     "ФК Ростов Ростов-на-Дону",
+     "Ростов Ростов-на-Дону",
+     "Торпедо",
+     "Ростсельмаш-2",
+     "Ростсельмаш",
+     "ФК «Ростов»",
+     "«Ростов»",
+     "ФК Ростсельмаш",
+     "Футбольный клуб \"Ростов\""
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "PFK ZSKA Moskau",
+     "en": "PFC CSKA Moscow",
+     "ru": "ЦСКА"
+    },
+    "name": "CSKA Moscow",
+    "names": [
+     "CSKA Moscow",
+     "ЦСКА",
+     "PFK ZSKA Moskau",
+     "PFC CSKA Moscow",
+     "ЦСКА Москва",
+     "Команда лейтенантов",
+     "ФК ЦСКА Москва",
+     "ПФК ЦСКА",
+     "ПФК ЦСКА Москва",
+     "FK ZSKA Moskau",
+     "ZSKA Moskau",
+     "PFC ZSKA Moskau"
+    ]
+   },
+   "id": "thesportsdb:2501994",
+   "league": "Russian Premier League",
+   "leagueLabel": {
+    "de": "Russische Premjer-Liga",
+    "ru": "РПЛ"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1803744000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FK Fakel Woronesch",
+     "en": "FC Fakel Voronezh",
+     "ru": "Факел"
+    },
+    "name": "Fakel Voronezh",
+    "names": [
+     "Fakel Voronezh",
+     "Факел",
+     "FC Fakel Voronezh",
+     "FK Fakel Woronesch",
+     "Fakel Woronesch",
+     "Факел Воронеж",
+     "Футбольный клуб Факел Воронеж",
+     "Fakel Voronezh Logo"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Zenit St. Petersburg",
+     "en": "FC Zenit Saint Petersburg",
+     "ru": "Зенит"
+    },
+    "name": "Zenit Saint Petersburg",
+    "names": [
+     "Zenit Saint Petersburg",
+     "Зенит",
+     "Zenit St. Petersburg",
+     "FC Zenit Saint Petersburg",
+     "ФК «Зенит»",
+     "«Зенит»",
+     "ФК Зенит",
+     "ФК Зенит Санкт-Петербург",
+     "Зенит Санкт-Петербург",
+     "Сталинец Ленинград",
+     "Зенит Ленинград",
+     "Ф.К. Зенит Санкт-Петербург",
+     "Футбольный клуб «Зенит» Санкт-Петербург",
+     "Stalinez Leningrad",
+     "Zenit Leningrad",
+     "Stalinets Leningrad",
+     "Senit St. Petersburg",
+     "Zenit Sankt Petersburg",
+     "Futbolny klub „Senit“ Sankt-Peterburg",
+     "FC Zenit",
+     "Zenit",
+     "Football Club Zenit",
+     "VC Zenit Saint Petersburg"
+    ]
+   },
+   "id": "thesportsdb:2501995",
+   "league": "Russian Premier League",
+   "leagueLabel": {
+    "de": "Russische Premjer-Liga",
+    "ru": "РПЛ"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1803744000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Spartak Moskau",
+     "en": "Spartak Moscow",
+     "ru": "Спартак"
+    },
+    "name": "Spartak Moscow",
+    "names": [
+     "Spartak Moscow",
+     "Spartak Moskau",
+     "Спартак",
+     "FC Spartak Moscow",
+     "Spartak Moskva",
+     "Народная команда",
+     "ФК Спартак Москва",
+     "Спартак Москва",
+     "Спартак-Москва",
+     "ФК Спартак",
+     "ФКСМ",
+     "Московский футбольный клуб \"Спартак\"",
+     "FCSM",
+     "Футбольный клуб Спартак Москва"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FK Krasnodar",
+     "en": "FC Krasnodar",
+     "ru": "Краснодар"
+    },
+    "name": "Krasnodar",
+    "names": [
+     "Krasnodar",
+     "FK Krasnodar",
+     "Краснодар",
+     "FC Krasnodar",
+     "Футбольный клуб «Краснодар»",
+     "ФК Краснодар",
+     "ФК «Краснода́р»",
+     "«Краснода́р»"
+    ]
+   },
+   "id": "thesportsdb:2501996",
+   "league": "Russian Premier League",
+   "leagueLabel": {
+    "de": "Russische Premjer-Liga",
+    "ru": "РПЛ"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1803744000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Lokomotive Moskau",
+     "en": "FC Lokomotiv Moscow",
+     "ru": "Локомотив"
+    },
+    "name": "Lokomotiv Moscow",
+    "names": [
+     "Lokomotiv Moscow",
+     "Lokomotive Moskau",
+     "Локомотив",
+     "FC Lokomotiv Moscow",
+     "Lok Moskau",
+     "Lokomotiv Moskau",
+     "Lokomotiw Moskau",
+     "Локомотив Москва",
+     "ФК Локомотив Москва",
+     "Loko",
+     "ФКЛМ",
+     "Футбольный клуб Локомотив Москва",
+     "Локо"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Krylja Sowetow Samara",
+     "en": "FC Krylia Sovetov Samara",
+     "ru": "Крылья Советов"
+    },
+    "name": "Krylia Sovetov Samara",
+    "names": [
+     "Krylia Sovetov Samara",
+     "Krylja Sowetow Samara",
+     "Крылья Советов",
+     "FC Krylia Sovetov Samara",
+     "Krylja Sowetow Kujbyschew",
+     "Krylja Sowjetow Samara",
+     "FC Krylya Sovetov Samara",
+     "Krylya Sovetov Samara",
+     "Зенит Куйбышев",
+     "Крылья Советов-2",
+     "Крылья Советов Куйбышев",
+     "ФК КС",
+     "Крылья Советов Самара",
+     "ФК Крылья Советов",
+     "Зенит",
+     "PFC Krylia Sovetov"
+    ]
+   },
+   "id": "thesportsdb:2501997",
+   "league": "Russian Premier League",
+   "leagueLabel": {
+    "de": "Russische Premjer-Liga",
+    "ru": "РПЛ"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1803744000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FK Akron Toljatti",
+     "en": "FC Akron Tolyatti",
+     "ru": "Акрон"
+    },
+    "name": "Akron Tolyatti",
+    "names": [
+     "Akron Tolyatti",
+     "Акрон",
+     "FC Akron Tolyatti",
+     "FK Akron Toljatti",
+     "Akron Toljatti",
+     "ФК Акрон Тольятти",
+     "Акрон Тольятти"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Achmat Grosny",
+     "en": "FC Akhmat Grozny",
+     "ru": "Ахмат"
+    },
+    "name": "Akhmat Grozny",
+    "names": [
+     "Akhmat Grozny",
+     "Achmat Grosny",
+     "Ахмат",
+     "FC Akhmat Grozny",
+     "Terek Grosnij",
+     "FC Terek Grozny",
+     "Terek Grozny",
+     "Terek Grosny",
+     "Нефтяник",
+     "Терек Грозный",
+     "ФК Терек",
+     "Терек"
+    ]
+   },
+   "id": "thesportsdb:2501998",
+   "league": "Russian Premier League",
+   "leagueLabel": {
+    "de": "Russische Premjer-Liga",
+    "ru": "РПЛ"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1803744000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Rubin Kasan",
+     "en": "Rubin Kazan",
+     "ru": "Рубин"
+    },
+    "name": "Rubin Kazan",
+    "names": [
+     "Rubin Kazan",
+     "Rubin Kasan",
+     "Рубин",
+     "FC Rubin Kazan",
+     "FC Rubin Kasan",
+     "Рубин-ТАН",
+     "ФК Рубин",
+     "Искра",
+     "Рубин Казань",
+     "Футбольный клуб Рубин Казань"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Dynamo Moskau",
+     "en": "Dynamo Moscow",
+     "ru": "Динамо Москва"
+    },
+    "name": "Dynamo Moscow",
+    "names": [
+     "Dynamo Moscow",
+     "Динамо Москва",
+     "Dynamo Moskau",
+     "Dinamo Moskau",
+     "VC Dinamo Moscow",
+     "MGO VFSO \"Dynamo\"",
+     "Динамо"
+    ]
+   },
+   "id": "thesportsdb:2501999",
+   "league": "Russian Premier League",
+   "leagueLabel": {
+    "de": "Russische Premjer-Liga",
+    "ru": "РПЛ"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1803744000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FC Rodina Moskau",
+     "en": "FC Rodina Moscow",
+     "ru": "Родина"
+    },
+    "name": "Rodina Moscow",
+    "names": [
+     "Rodina Moscow",
+     "FC Rodina Moscow",
+     "FC Rodina Moskau",
+     "Rodina Moskau",
+     "Родина"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Baltika Kaliningrad",
+     "en": "FC Baltika Kaliningrad",
+     "ru": "Балтика"
+    },
+    "name": "Baltika Kaliningrad",
+    "names": [
+     "Baltika Kaliningrad",
+     "Балтика",
+     "FC Baltika Kaliningrad",
+     "Футбольный клуб Балтика",
+     "Балтика Калининград",
+     "ФК Балтика",
+     "Футбольный клуб «Балтика» Калининград"
+    ]
+   },
+   "id": "thesportsdb:2502000",
+   "league": "Russian Premier League",
+   "leagueLabel": {
+    "de": "Russische Premjer-Liga",
+    "ru": "РПЛ"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1803744000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "FK Orenburg",
+     "en": "FC Orenburg",
+     "ru": "Оренбург"
+    },
+    "name": "Orenburg",
+    "names": [
+     "Orenburg",
+     "FK Orenburg",
+     "Оренбург",
+     "FC Orenburg",
+     "ФК Газовик Оренбург",
+     "Газовик Оренбург",
+     "Прогресс Оренбург",
+     "Локомотив Оренбург",
+     "Футбольный Клуб Оренбург",
+     "FC Gazovik Orenburg",
+     "Gazovik Orenburg"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FK Dynamo Machatschkala",
+     "en": "FC Dynamo Makhachkala",
+     "ru": "Динамо Махачкала"
+    },
+    "name": "Dynamo Makhachkala",
+    "names": [
+     "Dynamo Makhachkala",
+     "Динамо",
+     "FC Dynamo Makhachkala",
+     "FK Dynamo Machatschkala",
+     "Dynamo Machatschkala",
+     "Динамо Махачкала",
+     "Темп"
+    ]
+   },
+   "id": "thesportsdb:2502001",
+   "league": "Russian Premier League",
+   "leagueLabel": {
+    "de": "Russische Premjer-Liga",
+    "ru": "РПЛ"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1803744000
   }
  ],
- "generated": 1798532744,
+ "generated": 1798577425,
  "leagues": [
   {
    "label": {

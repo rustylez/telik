@@ -2973,6 +2973,154 @@
   {
    "away": {
     "label": {
+     "de": "Udinese Calcio",
+     "en": "Udinese Calcio",
+     "ru": "Удинезе"
+    },
+    "name": "Udinese",
+    "names": [
+     "Udinese",
+     "Udinese Calcio",
+     "Удинезе",
+     "Udinese Football",
+     "Udinese Football Club",
+     "Udinese FC",
+     "First Bianconeri of Italy"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "US Sassuolo Calcio",
+     "en": "US Sassuolo Calcio",
+     "ru": "Сассуоло"
+    },
+    "name": "Sassuolo",
+    "names": [
+     "Sassuolo",
+     "US Sassuolo Calcio",
+     "Сассуоло",
+     "Sassuolo Calcio",
+     "U.S. Sassuolo Calcio",
+     "Unione Sportiva Sassuolo Calcio"
+    ]
+   },
+   "id": "thesportsdb:2482309",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1799343000
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Cagliari Calcio",
+     "en": "Cagliari Calcio",
+     "ru": "Кальяри"
+    },
+    "name": "Cagliari",
+    "names": [
+     "Cagliari",
+     "Cagliari Calcio",
+     "Кальяри"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "SSC Neapel",
+     "en": "SSC Napoli",
+     "ru": "Наполи"
+    },
+    "name": "Napoli",
+    "names": [
+     "Napoli",
+     "SSC Napoli",
+     "SSC Neapel",
+     "Наполи",
+     "Società Sportiva Calcio Napoli",
+     "Societa Sportiva Calcio Napoli",
+     "SSCN",
+     "SSC Naples",
+     "S.S.C. Napoli",
+     "S.S.C.N."
+    ]
+   },
+   "id": "thesportsdb:2482311",
+   "league": "Serie A",
+   "leagueLabel": {
+    "ru": "Серия А"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1799351100
+  },
+  {
+   "away": {
+    "label": {
+     "de": "Newcastle United",
+     "en": "Newcastle United F.C.",
+     "ru": "Ньюкасл Юнайтед"
+    },
+    "name": "Newcastle United",
+    "names": [
+     "Newcastle United",
+     "Newcastle United F.C.",
+     "Ньюкасл Юнайтед",
+     "Newcastle United Football Club",
+     "Newcastle United FC",
+     "Newcastle",
+     "The Magpies",
+     "NUFC"
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "Manchester United",
+     "en": "Manchester United F.C.",
+     "ru": "Манчестер Юнайтед"
+    },
+    "name": "Manchester United",
+    "names": [
+     "Manchester United",
+     "Manchester United F.C.",
+     "Манчестер Юнайтед",
+     "Man United",
+     "MUFC",
+     "Manchester United Football Club",
+     "Manchester United FC",
+     "Man Utd",
+     "Red Devils",
+     "Man U",
+     "United",
+     "ManU",
+     "Newton Heath FC",
+     "Newton Heath",
+     "Newton Heath F.C.",
+     "Man U.",
+     "ManUtd",
+     "Manchester Utd.",
+     "Красные Дьяволы",
+     "ФК МЮ",
+     "Ман Ютд",
+     "Ман Юнайтед",
+     "МЮН",
+     "Красные"
+    ]
+   },
+   "id": "thesportsdb:2494190",
+   "league": "Premier League",
+   "leagueLabel": {
+    "ru": "Премьер-лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1799352000
+  },
+  {
+   "away": {
+    "label": {
      "de": "1. FSV Mainz 05",
      "en": "1. FSV Mainz 05",
      "ru": "Майнц 05"
@@ -4935,7 +5083,7 @@
    "start": 1803744000
   }
  ],
- "generated": 1798704005,
+ "generated": 1798749346,
  "leagues": [
   {
    "label": {

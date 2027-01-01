@@ -3187,6 +3187,51 @@
   {
    "away": {
     "label": {
+     "de": "FC Getafe",
+     "en": "Getafe CF",
+     "ru": "Хетафе"
+    },
+    "name": "Getafe",
+    "names": [
+     "Getafe",
+     "Getafe CF",
+     "FC Getafe",
+     "Хетафе",
+     "Getafe Club de Fútbol",
+     "Getafe Club de Futbol",
+     "Getafe Club de Fútbol Team",
+     "Getafe Football Club",
+     "Getafe Club of Football",
+     "Getafe C.F."
+    ]
+   },
+   "home": {
+    "label": {
+     "de": "FC Elche",
+     "en": "Elche CF",
+     "ru": "Эльче"
+    },
+    "name": "Elche",
+    "names": [
+     "Elche",
+     "Elche CF",
+     "FC Elche",
+     "Эльче",
+     "Elche Club de Futbol"
+    ]
+   },
+   "id": "thesportsdb:2506358",
+   "league": "La Liga",
+   "leagueLabel": {
+    "ru": "Ла Лига"
+   },
+   "source": "TheSportsDB",
+   "sport": "soccer",
+   "start": 1799438400
+  },
+  {
+   "away": {
+    "label": {
      "de": "Galatasaray Istanbul",
      "en": "Galatasaray S.K.",
      "ru": "Галатасарай"
@@ -5083,7 +5128,7 @@
    "start": 1803744000
   }
  ],
- "generated": 1798792271,
+ "generated": 1798836856,
  "leagues": [
   {
    "label": {

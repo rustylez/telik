@@ -4,63 +4,6 @@
   {
    "away": {
     "label": {
-     "de": "FC Everton",
-     "en": "Everton F.C.",
-     "ru": "Эвертон"
-    },
-    "name": "Everton",
-    "names": [
-     "Everton",
-     "Everton F.C.",
-     "FC Everton",
-     "Эвертон",
-     "Everton Football Club",
-     "The Blues",
-     "Everton FC",
-     "The Toffees",
-     "EFC"
-    ]
-   },
-   "home": {
-    "label": {
-     "de": "Leeds United",
-     "en": "Leeds United F.C.",
-     "ru": "Лидс Юнайтед"
-    },
-    "name": "Leeds United",
-    "names": [
-     "Leeds United",
-     "Leeds United F.C.",
-     "Лидс Юнайтед",
-     "ФК «Лидс Юнайтед»",
-     "«Лидс Юнайтед»",
-     "Leeds United A.F.C.",
-     "Leeds United LFC",
-     "Leeds United Football Club",
-     "Leeds United FC",
-     "Leeds United Association Football Club",
-     "Leeds United AFC",
-     "Leeds",
-     "United",
-     "The Peacocks",
-     "LUFC",
-     "L.U.F.C.",
-     "Leeds Utd",
-     "LeedsUnited"
-    ]
-   },
-   "id": "thesportsdb:2494187",
-   "league": "Premier League",
-   "leagueLabel": {
-    "ru": "Премьер-лига"
-   },
-   "source": "TheSportsDB",
-   "sport": "soccer",
-   "start": 1798833600
-  },
-  {
-   "away": {
-    "label": {
      "de": "CFC Genua",
      "en": "Genoa CFC",
      "ru": "Дженоа"
@@ -5128,7 +5071,7 @@
    "start": 1803744000
   }
  ],
- "generated": 1798836856,
+ "generated": 1798876169,
  "leagues": [
   {
    "label": {
